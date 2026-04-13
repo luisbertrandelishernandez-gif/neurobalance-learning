@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NeuroBalance SNA Learning - Mini-curso educativo de Sistema Nervioso Autónomo y Variabilidad de la Frecuencia Cardíaca">
+  <meta name="theme-color" content="#1F4E79">
+  <title>NeuroBalance Learning</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Skip link accesibilidad -->
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <header class="app-header" role="banner">
+    <div class="header-inner">
+      <h1 class="app-title">
+        <span class="app-icon" aria-hidden="true">♥</span>
+        NeuroBalance Learning
+      </h1>
+      <button id="btn-theme" class="btn-icon" aria-label="Cambiar tema claro/oscuro" title="Cambiar tema">
+        <span id="theme-icon">🌙</span>
+      </button>
+    </div>
+    <nav class="main-nav" role="navigation" aria-label="Navegación principal">
+      <a href="#/inicio" class="nav-link active" data-route="inicio">Inicio</a>
+      <a href="#/curso" class="nav-link" data-route="curso">Curso</a>
+      <a href="#/casos" class="nav-link" data-route="casos">Casos</a>
+      <a href="#/biblioteca" class="nav-link" data-route="biblioteca">Biblioteca</a>
+      <a href="#/progreso" class="nav-link" data-route="progreso">Progreso</a>
+    </nav>
+  </header>
+
+  <main id="main-content" class="main-content" role="main" aria-live="polite">
+    <div id="app-view" class="view-container">
+      <!-- Contenido dinámico renderizado por app.js -->
+      <div class="loading-screen">
+        <div class="spinner" aria-hidden="true"></div>
+        <p>Cargando NeuroBalance...</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="app-footer" role="contentinfo">
+    <div class="footer-inner">
+      <p class="footer-version">APP-003 NeuroBalance Learning v1.0 — Bloque 13</p>
+      <div class="footer-actions">
+        <button id="btn-export" class="btn-small" aria-label="Exportar progreso">Exportar progreso</button>
+        <button id="btn-import" class="btn-small" aria-label="Importar progreso">Importar progreso</button>
+        <input type="file" id="import-file" accept=".json" class="hidden" aria-hidden="true">
+      </div>
+    </div>
+  </footer>
+
+  <!-- Módulos JS -->
+  <script src="modules/srs.js"></script>
+  <script src="modules/curso.js"></script>
+  <script src="modules/casos.js"></script>
+  <script src="modules/biblioteca.js"></script>
+  <script src="modules/progreso.js"></script>
+  <script src="app.js"></script>
+
+  <script>
+    // Registro Service Worker
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('sw.js')
+          .then(reg => console.log('SW registrado:', reg.scope))
+          .catch(err => console.warn('SW no registrado:', err));
+      });
+    }
+  </script>
+</body>
+</html>

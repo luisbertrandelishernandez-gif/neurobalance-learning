@@ -1,0 +1,1659 @@
+{
+  "schema_version": "1.0",
+  "generado": "2026-04-13T23:30:00Z",
+  "fuente": "Claude desde patrones_sna.json",
+  "total_casos": 45,
+  "distribucion": {
+    "P1": 5,
+    "P4": 5,
+    "P5": 5,
+    "P9": 5,
+    "P10": 5,
+    "P14": 5,
+    "P-CRONO": 5,
+    "P-GAIN": 5,
+    "P-MIX": 5
+  },
+  "casos": [
+    {
+      "caso_id": "CASO-P1-1",
+      "paciente": {
+        "edad": 45,
+        "sexo": "M",
+        "motivo_consulta": "Dolor cervical persistente con cefalea tensional diaria",
+        "antecedentes": [
+          "Hipertensión arterial en tratamiento",
+          "Bruxismo nocturno"
+        ]
+      },
+      "sintomas_actuales": [
+        "Cefalea tensional occipital diaria",
+        "Contractura trapecios bilateral",
+        "Insomnio de conciliación",
+        "Sudoración palmar frecuente"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 12,
+        "SDNN_ms": 28,
+        "LF_HF": 3.8,
+        "pNN50_pct": 3,
+        "FC_media_lpm": 94
+      },
+      "otros_signos": {
+        "PA_mmHg": "145/92",
+        "peso_kg": 82,
+        "IMC": 26.3
+      },
+      "patron_correcto": "P1",
+      "razonamiento_clinico": "El RMSSD de 12 ms y SDNN de 28 ms indican una actividad vagal muy reducida. El ratio LF/HF de 3.8 y la FC de 94 lpm confirman predominio simpático claro. La combinación de cefalea tensional, bruxismo e hipertensión refuerzan el cuadro de hiperactividad simpática generalizada, descartando P5 por la ausencia de compromiso barorreflejo sostenido.",
+      "tratamiento_sugerido": "Respiración rítmica a 0.1 Hz (6 resp/min), vocalización prolongada con fonemas nasales, movilización cervicotorácica suave progresiva",
+      "dificultad": "facil"
+    },
+    {
+      "caso_id": "CASO-P1-2",
+      "paciente": {
+        "edad": 38,
+        "sexo": "F",
+        "motivo_consulta": "Taquicardia recurrente sin causa cardiológica identificada",
+        "antecedentes": [
+          "Ansiedad generalizada diagnosticada hace 2 años",
+          "Consumo elevado de cafeína"
+        ]
+      },
+      "sintomas_actuales": [
+        "Palpitaciones frecuentes en reposo",
+        "Tensión muscular generalizada",
+        "Dificultad para relajarse",
+        "Manos frías con sudoración"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 14,
+        "SDNN_ms": 31,
+        "LF_HF": 4.1,
+        "pNN50_pct": 2,
+        "FC_media_lpm": 96
+      },
+      "otros_signos": {
+        "PA_mmHg": "138/88",
+        "peso_kg": 62,
+        "IMC": 23.1
+      },
+      "patron_correcto": "P1",
+      "razonamiento_clinico": "RMSSD de 14 ms y SDNN de 31 ms muestran actividad parasimpática claramente deprimida. LF/HF de 4.1 con FC de 96 lpm son marcadores típicos de hiperactividad simpática generalizada. No corresponde a P-GAIN porque no hay hipersensibilidad interoceptiva sino activación simpática difusa con síntomas musculoesqueléticos y vasomotores generalizados.",
+      "tratamiento_sugerido": "Protocolo de respiración coherente a 0.1 Hz, ejercicios de vocalización con exhalación prolongada, movilización articular cervicotorácica",
+      "dificultad": "facil"
+    },
+    {
+      "caso_id": "CASO-P1-3",
+      "paciente": {
+        "edad": 52,
+        "sexo": "M",
+        "motivo_consulta": "Episodios de opresión torácica con estudio cardiológico normal",
+        "antecedentes": [
+          "Estrés laboral crónico",
+          "Exfumador desde hace 3 años"
+        ]
+      },
+      "sintomas_actuales": [
+        "Opresión precordial no cardiogénica",
+        "Hiperventilación ocasional",
+        "Fatiga matutina",
+        "Irritabilidad marcada"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 11,
+        "SDNN_ms": 26,
+        "LF_HF": 3.5,
+        "pNN50_pct": 2,
+        "FC_media_lpm": 91
+      },
+      "otros_signos": {
+        "PA_mmHg": "148/94",
+        "peso_kg": 89,
+        "IMC": 28.7
+      },
+      "patron_correcto": "P1",
+      "razonamiento_clinico": "Valores de RMSSD (11 ms) y SDNN (26 ms) muy por debajo de los umbrales normales junto con LF/HF de 3.5 y FC de 91 lpm configuran un patrón de activación simpática generalizada. Se diferencia de P5 porque no hay evidencia de disfunción barorrefleja sostenida ni tiempo de recuperación prolongado. El cuadro clínico es compatible con somatización simpática a nivel torácico.",
+      "tratamiento_sugerido": "Respiración diafragmática lenta a 0.1 Hz, vocalización con prolongación espiratoria, movilización suave de charnela cervicotorácica",
+      "dificultad": "medio"
+    },
+    {
+      "caso_id": "CASO-P1-4",
+      "paciente": {
+        "edad": 29,
+        "sexo": "F",
+        "motivo_consulta": "Migrañas frecuentes con componente tensional",
+        "antecedentes": [
+          "Uso prolongado de pantallas",
+          "Sedentarismo"
+        ]
+      },
+      "sintomas_actuales": [
+        "Migraña tensional 3-4 veces/semana",
+        "Rigidez suboccipital",
+        "Boca seca frecuente",
+        "Digestiones pesadas"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 16,
+        "SDNN_ms": 35,
+        "LF_HF": 2.9,
+        "pNN50_pct": 5,
+        "FC_media_lpm": 88
+      },
+      "otros_signos": {
+        "PA_mmHg": "132/84",
+        "peso_kg": 58,
+        "IMC": 22.0
+      },
+      "patron_correcto": "P1",
+      "razonamiento_clinico": "RMSSD de 16 ms y SDNN de 35 ms están por debajo de los umbrales de normalidad, con LF/HF de 2.9 y FC de 88 lpm confirmando predominio simpático. Aunque los valores están más cerca de los límites que otros casos P1, la sintomatología de rigidez suboccipital, sequedad oral y trastorno digestivo apunta a activación simpática difusa. No es P14 porque la FC está por encima de 85 y la rigidez no es autonómica global.",
+      "tratamiento_sugerido": "Técnica de respiración rítmica 0.1 Hz, fonación prolongada con resonancia torácica, movilización cervicotorácica con tracción suave",
+      "dificultad": "medio"
+    },
+    {
+      "caso_id": "CASO-P1-5",
+      "paciente": {
+        "edad": 61,
+        "sexo": "M",
+        "motivo_consulta": "Temblor fino en manos asociado a nerviosismo constante",
+        "antecedentes": [
+          "Diabetes mellitus tipo 2 controlada",
+          "Hipertiroidismo subclínico descartado"
+        ]
+      },
+      "sintomas_actuales": [
+        "Temblor fino distal bilateral",
+        "Inquietud motora",
+        "Tensión mandibular",
+        "Despertar precoz a las 4-5 AM"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 10,
+        "SDNN_ms": 24,
+        "LF_HF": 4.5,
+        "pNN50_pct": 1,
+        "FC_media_lpm": 98
+      },
+      "otros_signos": {
+        "PA_mmHg": "152/96",
+        "peso_kg": 76,
+        "IMC": 25.8
+      },
+      "patron_correcto": "P1",
+      "razonamiento_clinico": "Valores extremos de RMSSD (10 ms), SDNN (24 ms) y LF/HF (4.5) con FC elevada de 98 lpm indican hiperactividad simpática severa. El temblor fino, la inquietud motora y el despertar precoz son manifestaciones clásicas de tono simpático excesivo. Se descarta hipertiroidismo subclínico por antecedentes. Pese a la edad, el cuadro no corresponde a P14 porque la FC supera 85 lpm y el ratio LF/HF es muy elevado.",
+      "tratamiento_sugerido": "Respiración lenta 0.1 Hz con retroalimentación visual, vocalización sostenida, movilización cervicotorácica combinada con técnica miofascial suave",
+      "dificultad": "dificil"
+    },
+    {
+      "caso_id": "CASO-P4-1",
+      "paciente": {
+        "edad": 34,
+        "sexo": "F",
+        "motivo_consulta": "Fatiga crónica con somnolencia diurna excesiva",
+        "antecedentes": [
+          "Síndrome de fatiga crónica en estudio",
+          "Hipotensión habitual"
+        ]
+      },
+      "sintomas_actuales": [
+        "Somnolencia diurna incapacitante",
+        "Mareo al incorporarse",
+        "Extremidades frías",
+        "Bradicardia sinusal conocida"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 48,
+        "SDNN_ms": 72,
+        "LF_HF": 0.5,
+        "pNN50_pct": 38,
+        "FC_media_lpm": 52
+      },
+      "otros_signos": {
+        "PA_mmHg": "98/62",
+        "peso_kg": 55,
+        "IMC": 20.8
+      },
+      "patron_correcto": "P4",
+      "razonamiento_clinico": "RMSSD elevado (48 ms) con LF/HF de 0.5 y FC de 52 lpm indican claro predominio parasimpático. Es un patrón hipervagal compensador: el vago se ha sobreactivado como mecanismo de protección. Se distingue de P9 porque aquí la respuesta vagal es alta (no hay hipoactividad simpática primaria sino exceso vagal). La hipotensión y mareo ortostático son consecuencia directa.",
+      "tratamiento_sugerido": "Activación simpática suave con ejercicios de handgrip isométrico, ortoestatismo graduado progresivo, estimulación térmica con contrastes leves",
+      "dificultad": "facil"
+    },
+    {
+      "caso_id": "CASO-P4-2",
+      "paciente": {
+        "edad": 42,
+        "sexo": "M",
+        "motivo_consulta": "Sensación de desmayo recurrente sin pérdida de conocimiento",
+        "antecedentes": [
+          "Síncope vasovagal hace 5 años",
+          "Deportista recreativo"
+        ]
+      },
+      "sintomas_actuales": [
+        "Presíncopes frecuentes al ponerse de pie",
+        "Visión borrosa transitoria",
+        "Lentitud cognitiva matutina",
+        "Náuseas ocasionales"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 55,
+        "SDNN_ms": 80,
+        "LF_HF": 0.4,
+        "pNN50_pct": 42,
+        "FC_media_lpm": 48
+      },
+      "otros_signos": {
+        "PA_mmHg": "102/58",
+        "peso_kg": 74,
+        "IMC": 23.5
+      },
+      "patron_correcto": "P4",
+      "razonamiento_clinico": "RMSSD de 55 ms y pNN50 de 42% reflejan tono vagal muy elevado. FC de 48 lpm y LF/HF de 0.4 confirman dominio parasimpático. El antecedente de síncope vasovagal y los presíncopes actuales son coherentes con un patrón hipervagal compensador. No es P9 porque el problema no es la falta de simpático sino el exceso de vago que inhibe la respuesta cardiovascular adecuada.",
+      "tratamiento_sugerido": "Handgrip isométrico progresivo, protocolo de ortoestatismo graduado con monitorización, activación simpática controlada con ejercicio ligero",
+      "dificultad": "facil"
+    },
+    {
+      "caso_id": "CASO-P4-3",
+      "paciente": {
+        "edad": 68,
+        "sexo": "F",
+        "motivo_consulta": "Caídas frecuentes asociadas a mareo postural",
+        "antecedentes": [
+          "Hipotiroidismo en tratamiento",
+          "Osteoporosis"
+        ]
+      },
+      "sintomas_actuales": [
+        "Mareo postural intenso",
+        "Caídas sin causa mecánica",
+        "Astenia profunda",
+        "Digestión lenta con saciedad precoz"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 38,
+        "SDNN_ms": 58,
+        "LF_HF": 0.6,
+        "pNN50_pct": 30,
+        "FC_media_lpm": 54
+      },
+      "otros_signos": {
+        "PA_mmHg": "100/60",
+        "peso_kg": 60,
+        "IMC": 24.2
+      },
+      "patron_correcto": "P4",
+      "razonamiento_clinico": "RMSSD de 38 ms con LF/HF de 0.6 y FC de 54 lpm marcan predominio parasimpático. En una paciente de 68 años, estos valores de RMSSD son inusualmente altos, lo que sugiere un mecanismo compensador hipervagal. Las caídas posturales y la hipotensión son típicas de la insuficiencia de respuesta simpática ortostática por exceso vagal. No es P14 porque el RMSSD es alto, no bajo.",
+      "tratamiento_sugerido": "Handgrip con incremento graduado de intensidad, ortoestatismo progresivo desde decúbito, ejercicio aeróbico leve con supervisión",
+      "dificultad": "medio"
+    },
+    {
+      "caso_id": "CASO-P4-4",
+      "paciente": {
+        "edad": 25,
+        "sexo": "M",
+        "motivo_consulta": "Incapacidad para mantener el rendimiento deportivo habitual",
+        "antecedentes": [
+          "Triatleta amateur",
+          "Sobreentrenamiento previo hace 1 año"
+        ]
+      },
+      "sintomas_actuales": [
+        "Bradicardia marcada en reposo",
+        "Fatiga desproporcionada al esfuerzo",
+        "Hipotensión postejercicio prolongada",
+        "Recuperación post-esfuerzo lenta"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 62,
+        "SDNN_ms": 95,
+        "LF_HF": 0.3,
+        "pNN50_pct": 48,
+        "FC_media_lpm": 46
+      },
+      "otros_signos": {
+        "PA_mmHg": "105/60",
+        "peso_kg": 70,
+        "IMC": 21.9
+      },
+      "patron_correcto": "P4",
+      "razonamiento_clinico": "RMSSD de 62 ms y pNN50 de 48% son extremadamente elevados incluso para un deportista. LF/HF de 0.3 y FC de 46 lpm confirman dominio vagal excesivo. El cuadro es compatible con hipervagotonia por sobreentrenamiento: el sistema parasimpático se ha sobrecompensado generando bradicardia patológica y fatiga paradójica. Se diferencia de un corazón de atleta normal porque hay sintomatología asociada.",
+      "tratamiento_sugerido": "Activación simpática controlada con handgrip, ortoestatismo activo, reprogramación del entrenamiento con períodos de activación simpática dosificada",
+      "dificultad": "dificil"
+    },
+    {
+      "caso_id": "CASO-P4-5",
+      "paciente": {
+        "edad": 57,
+        "sexo": "F",
+        "motivo_consulta": "Sensación de pesadez corporal generalizada con dificultad para iniciar actividades",
+        "antecedentes": [
+          "Depresión mayor en remisión parcial",
+          "Fibromialgia diagnosticada"
+        ]
+      },
+      "sintomas_actuales": [
+        "Pesadez corporal matutina intensa",
+        "Hipersomnia con sueño no reparador",
+        "Hipotensión ortostática sintomática",
+        "Motilidad intestinal aumentada"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 44,
+        "SDNN_ms": 65,
+        "LF_HF": 0.7,
+        "pNN50_pct": 34,
+        "FC_media_lpm": 56
+      },
+      "otros_signos": {
+        "PA_mmHg": "96/58",
+        "peso_kg": 68,
+        "IMC": 26.6
+      },
+      "patron_correcto": "P4",
+      "razonamiento_clinico": "RMSSD de 44 ms con LF/HF de 0.7 y FC de 56 lpm muestran predominio parasimpático evidente. La motilidad intestinal aumentada es signo de tono vagal elevado a nivel esplácnico. La hipersomnia y pesadez son manifestaciones del freno vagal excesivo. Se diferencia de P9 (simpático hipoactivo) porque aquí el tono vagal está activamente elevado, no hay simplemente ausencia de simpático.",
+      "tratamiento_sugerido": "Handgrip isométrico progresivo, ortoestatismo graduado con sesiones cortas, estimulación simpática suave mediante contrastes térmicos",
+      "dificultad": "medio"
+    },
+    {
+      "caso_id": "CASO-P5-1",
+      "paciente": {
+        "edad": 50,
+        "sexo": "M",
+        "motivo_consulta": "Hipertensión resistente con pobre respuesta a medicación",
+        "antecedentes": [
+          "HTA resistente a 3 fármacos",
+          "Apnea obstructiva del sueño leve"
+        ]
+      },
+      "sintomas_actuales": [
+        "PA elevada persistente",
+        "Enrojecimiento facial con calor",
+        "Distensión abdominal constante",
+        "Recuperación cardiovascular post-esfuerzo mayor a 5 minutos"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 11,
+        "SDNN_ms": 25,
+        "LF_HF": 3.9,
+        "pNN50_pct": 2,
+        "FC_media_lpm": 92,
+        "tiempo_recuperacion_min": 5.2
+      },
+      "otros_signos": {
+        "PA_mmHg": "158/98",
+        "peso_kg": 95,
+        "IMC": 30.1
+      },
+      "patron_correcto": "P5",
+      "razonamiento_clinico": "RMSSD (11 ms) y LF/HF (3.9) con FC de 92 lpm podrían sugerir P1, pero el dato clave es el tiempo de recuperación de 5.2 minutos, que indica disfunción barorrefleja sostenida. La HTA resistente y los síntomas esplácnicos (distensión abdominal) confirman que el simpático actúa específicamente sobre el eje barorreflejo-esplácnico. P5 se distingue de P1 por este componente barorreflejo y la cronicidad del patrón.",
+      "tratamiento_sugerido": "Restaurar sensibilidad barorrefleja con respiración lenta progresiva combinada con ejercicio aeróbico graduado de baja intensidad",
+      "dificultad": "medio"
+    },
+    {
+      "caso_id": "CASO-P5-2",
+      "paciente": {
+        "edad": 63,
+        "sexo": "F",
+        "motivo_consulta": "Dolor abdominal crónico funcional con estudios digestivos normales",
+        "antecedentes": [
+          "Síndrome de intestino irritable",
+          "Menopausia hace 10 años sin THS"
+        ]
+      },
+      "sintomas_actuales": [
+        "Dolor abdominal tipo cólico recurrente",
+        "PA lábil con picos hipertensivos",
+        "Disnea de esfuerzo moderado",
+        "Recuperación cardiovascular lenta tras subir escaleras (>4 min)"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 13,
+        "SDNN_ms": 30,
+        "LF_HF": 3.2,
+        "pNN50_pct": 3,
+        "FC_media_lpm": 89,
+        "tiempo_recuperacion_min": 4.5
+      },
+      "otros_signos": {
+        "PA_mmHg": "150/94",
+        "peso_kg": 72,
+        "IMC": 28.4
+      },
+      "patron_correcto": "P5",
+      "razonamiento_clinico": "Los valores de RMSSD (13 ms) y LF/HF (3.2) reflejan hipertonía simpática, pero la clave diferencial con P1 es el tiempo de recuperación de 4.5 min y la afectación esplácnica (dolor abdominal funcional, SII). La PA lábil con picos señala disfunción barorrefleja. El cuadro es de hipertonía simpática sostenida con compromiso barorreflejo-esplácnico, no una activación simpática generalizada transitoria.",
+      "tratamiento_sugerido": "Respiración lenta para restaurar sensibilidad barorrefleja, ejercicio aeróbico graduado con monitoreo de recuperación cardiovascular",
+      "dificultad": "medio"
+    },
+    {
+      "caso_id": "CASO-P5-3",
+      "paciente": {
+        "edad": 71,
+        "sexo": "M",
+        "motivo_consulta": "Disnea de esfuerzo progresiva con estudio cardiológico y pulmonar normales",
+        "antecedentes": [
+          "Diabetes tipo 2 de 15 años de evolución",
+          "Neuropatía periférica leve"
+        ]
+      },
+      "sintomas_actuales": [
+        "Disnea a esfuerzos moderados",
+        "Taquicardia persistente en reposo",
+        "Hiperhidrosis truncal",
+        "Tiempo de recuperación post-marcha >6 minutos"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 8,
+        "SDNN_ms": 20,
+        "LF_HF": 4.2,
+        "pNN50_pct": 1,
+        "FC_media_lpm": 96,
+        "tiempo_recuperacion_min": 6.3
+      },
+      "otros_signos": {
+        "PA_mmHg": "160/100",
+        "peso_kg": 84,
+        "IMC": 27.5
+      },
+      "patron_correcto": "P5",
+      "razonamiento_clinico": "RMSSD extremadamente bajo (8 ms) con LF/HF elevado (4.2) y FC de 96 lpm muestran dominio simpático intenso. El tiempo de recuperación de 6.3 minutos es el marcador determinante del compromiso barorreflejo. La neuropatía diabética de larga evolución ha deteriorado la función barorrefleja, generando una hipertonía simpática sostenida. Se diferencia de P1 porque el mecanismo es la pérdida de control barorreflejo, no una hiperactivación central.",
+      "tratamiento_sugerido": "Respiración lenta progresiva con biofeedback para restaurar sensibilidad barorrefleja, caminata graduada con control de recuperación",
+      "dificultad": "dificil"
+    },
+    {
+      "caso_id": "CASO-P5-4",
+      "paciente": {
+        "edad": 44,
+        "sexo": "F",
+        "motivo_consulta": "Rubor facial intenso con sensación de calor interno recurrente",
+        "antecedentes": [
+          "Rosácea diagnosticada",
+          "Estrés laboral prolongado como docente"
+        ]
+      },
+      "sintomas_actuales": [
+        "Rubor facial intenso y frecuente",
+        "Hinchazón abdominal postprandial severa",
+        "Taquicardia con mala recuperación post-esfuerzo (>3.5 min)",
+        "Sudoración profusa en zona truncal"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 15,
+        "SDNN_ms": 33,
+        "LF_HF": 2.8,
+        "pNN50_pct": 4,
+        "FC_media_lpm": 88,
+        "tiempo_recuperacion_min": 3.8
+      },
+      "otros_signos": {
+        "PA_mmHg": "142/90",
+        "peso_kg": 65,
+        "IMC": 24.1
+      },
+      "patron_correcto": "P5",
+      "razonamiento_clinico": "RMSSD de 15 ms y LF/HF de 2.8 con FC de 88 lpm indican hipertonía simpática. El tiempo de recuperación de 3.8 min (>3 min) y la afectación esplácnica (hinchazón abdominal severa) y vasomotora (rubor facial) señalan compromiso barorreflejo-esplácnico sostenido. Aunque los valores están cercanos a P1, la combinación de recuperación lenta + síntomas esplácnicos confirma P5.",
+      "tratamiento_sugerido": "Protocolo de respiración lenta para mejorar barorreflejo, ejercicio graduado con monitorización de tiempo de recuperación cardiovascular",
+      "dificultad": "dificil"
+    },
+    {
+      "caso_id": "CASO-P5-5",
+      "paciente": {
+        "edad": 58,
+        "sexo": "M",
+        "motivo_consulta": "Mareos posturales con hipertensión de difícil control",
+        "antecedentes": [
+          "HTA de 10 años de evolución",
+          "Insuficiencia renal crónica estadio 2"
+        ]
+      },
+      "sintomas_actuales": [
+        "Mareo al cambiar de posición",
+        "PA variable con picos matutinos",
+        "Pesadez epigástrica crónica",
+        "Recuperación tras test de esfuerzo >4 min"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 10,
+        "SDNN_ms": 22,
+        "LF_HF": 3.6,
+        "pNN50_pct": 2,
+        "FC_media_lpm": 90,
+        "tiempo_recuperacion_min": 4.8
+      },
+      "otros_signos": {
+        "PA_mmHg": "155/96",
+        "peso_kg": 88,
+        "IMC": 29.3
+      },
+      "patron_correcto": "P5",
+      "razonamiento_clinico": "RMSSD (10 ms), LF/HF (3.6), FC (90 lpm) confirman hipertonía simpática. El tiempo de recuperación de 4.8 min y la variabilidad de PA con picos matutinos son hallazgos típicos de disfunción barorrefleja crónica. La insuficiencia renal puede contribuir a la alteración barorrefleja. La pesadez epigástrica indica afectación esplácnica. Conjunto compatible con P5 más que P1 por la cronicidad barorrefleja.",
+      "tratamiento_sugerido": "Respiración lenta con entrenamiento barorreflejo, ejercicio graduado de baja carga con control estricto de PA y tiempos de recuperación",
+      "dificultad": "medio"
+    },
+    {
+      "caso_id": "CASO-P9-1",
+      "paciente": {
+        "edad": 40,
+        "sexo": "F",
+        "motivo_consulta": "Falta de energía con sensación de apatía física persistente",
+        "antecedentes": [
+          "Hipotiroidismo subclínico",
+          "Sedentarismo crónico"
+        ]
+      },
+      "sintomas_actuales": [
+        "Falta de reactividad física ante estímulos",
+        "Dificultad para generar calor corporal",
+        "Motivación reducida para el movimiento",
+        "Tolerancia baja al frío"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 35,
+        "SDNN_ms": 52,
+        "LF_HF": 0.7,
+        "pNN50_pct": 22,
+        "FC_media_lpm": 64
+      },
+      "otros_signos": {
+        "PA_mmHg": "108/68",
+        "peso_kg": 66,
+        "IMC": 25.0
+      },
+      "patron_correcto": "P9",
+      "razonamiento_clinico": "FC de 64 lpm (rango 60-70) con LF/HF de 0.7 (<1.0) configuran el patrón de simpático hipoactivo. A diferencia de P4, aquí el RMSSD no está excesivamente elevado (35 ms es moderado) y no hay bradicardia marcada. El problema no es exceso vagal sino déficit de respuesta simpática: la paciente no puede generar activación adecuada ante demandas. La apatía física y la intolerancia al frío refuerzan la hipoactividad simpática.",
+      "tratamiento_sugerido": "Handgrip isométrico para potenciar respuesta simpática controlada, ejercicio dosificado progresivo, contrastes térmicos con agua fría-templada",
+      "dificultad": "facil"
+    },
+    {
+      "caso_id": "CASO-P9-2",
+      "paciente": {
+        "edad": 55,
+        "sexo": "M",
+        "motivo_consulta": "Hipotensión ortostática asintomática detectada en revisión",
+        "antecedentes": [
+          "Parkinson incipiente en estudio",
+          "Estreñimiento crónico"
+        ]
+      },
+      "sintomas_actuales": [
+        "Caída de PA al ponerse de pie sin mareo subjetivo",
+        "Frialdad distal persistente",
+        "Falta de sudoración ante calor",
+        "Voz monótona con poca modulación"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 30,
+        "SDNN_ms": 45,
+        "LF_HF": 0.6,
+        "pNN50_pct": 18,
+        "FC_media_lpm": 66
+      },
+      "otros_signos": {
+        "PA_mmHg": "112/70",
+        "peso_kg": 72,
+        "IMC": 24.0
+      },
+      "patron_correcto": "P9",
+      "razonamiento_clinico": "FC de 66 lpm y LF/HF de 0.6 marcan hipoactividad simpática. El RMSSD de 30 ms es moderado, no excesivo como en P4. La ausencia de sudoración, la frialdad distal y la monotonía vocal son signos clásicos de déficit simpático periférico. El Parkinson incipiente puede explicar la denervación simpática. Se diferencia de P4 porque no hay exceso vagal compensador sino fallo primario del simpático.",
+      "tratamiento_sugerido": "Handgrip con resistencia progresiva, ejercicio aeróbico dosificado, contrastes térmicos para estimular respuesta simpática periférica",
+      "dificultad": "medio"
+    },
+    {
+      "caso_id": "CASO-P9-3",
+      "paciente": {
+        "edad": 33,
+        "sexo": "F",
+        "motivo_consulta": "Incapacidad para realizar ejercicio físico sin fatiga extrema inmediata",
+        "antecedentes": [
+          "Long COVID diagnosticado hace 18 meses",
+          "Previamente activa físicamente"
+        ]
+      },
+      "sintomas_actuales": [
+        "Intolerancia al ejercicio con fatiga desproporcionada",
+        "Frecuencia cardíaca que no sube adecuadamente con esfuerzo",
+        "Extremidades frías de forma crónica",
+        "Hipersomnia diurna leve"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 32,
+        "SDNN_ms": 48,
+        "LF_HF": 0.8,
+        "pNN50_pct": 20,
+        "FC_media_lpm": 62
+      },
+      "otros_signos": {
+        "PA_mmHg": "104/66",
+        "peso_kg": 58,
+        "IMC": 21.6
+      },
+      "patron_correcto": "P9",
+      "razonamiento_clinico": "FC de 62 lpm en el rango P9 (60-70) con LF/HF de 0.8. El dato clínico clave es la incapacidad del corazón para acelerar adecuadamente con el esfuerzo (incompetencia cronotrópica simpática). El RMSSD de 32 ms no es excesivamente alto, descartando P4. El Long COVID ha generado una disautonomía con predominio de hipoactividad simpática, impidiendo la respuesta adaptativa al ejercicio.",
+      "tratamiento_sugerido": "Potenciación simpática controlada con handgrip progresivo, ejercicio aeróbico en dosis mínimas incrementales, contrastes térmicos suaves",
+      "dificultad": "medio"
+    },
+    {
+      "caso_id": "CASO-P9-4",
+      "paciente": {
+        "edad": 76,
+        "sexo": "M",
+        "motivo_consulta": "Caídas frecuentes al levantarse de la silla",
+        "antecedentes": [
+          "Enfermedad de Parkinson diagnosticada hace 3 años",
+          "Polimedicación (levodopa, antihipertensivo)"
+        ]
+      },
+      "sintomas_actuales": [
+        "Caídas al incorporarse sin mareo previo",
+        "Anhidrosis en tronco",
+        "Dificultad para regular temperatura corporal",
+        "Estreñimiento severo"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 28,
+        "SDNN_ms": 40,
+        "LF_HF": 0.5,
+        "pNN50_pct": 15,
+        "FC_media_lpm": 68
+      },
+      "otros_signos": {
+        "PA_mmHg": "110/65",
+        "peso_kg": 68,
+        "IMC": 23.2
+      },
+      "patron_correcto": "P9",
+      "razonamiento_clinico": "FC de 68 lpm (dentro del rango 60-70) con LF/HF de 0.5 confirman hipoactividad simpática. La enfermedad de Parkinson causa denervación simpática progresiva que explica la anhidrosis, la disregulación térmica y el estreñimiento. El RMSSD de 28 ms es moderado, no elevado como en P4. Las caídas al incorporarse sin mareo previo sugieren fallo simpático en el ajuste postural más que exceso vagal.",
+      "tratamiento_sugerido": "Handgrip isométrico adaptado, ejercicio sentado con incremento gradual de bipedestación, contrastes térmicos en extremidades",
+      "dificultad": "dificil"
+    },
+    {
+      "caso_id": "CASO-P9-5",
+      "paciente": {
+        "edad": 48,
+        "sexo": "F",
+        "motivo_consulta": "Sensación constante de frío corporal que no mejora con abrigo",
+        "antecedentes": [
+          "Tiroidectomía parcial hace 5 años",
+          "Tratamiento sustitutivo con levotiroxina ajustado"
+        ]
+      },
+      "sintomas_actuales": [
+        "Frialdad corporal persistente incluso en ambiente cálido",
+        "Baja reactividad al estrés",
+        "Peristaltismo lento",
+        "Dificultad para despertar por las mañanas"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 34,
+        "SDNN_ms": 50,
+        "LF_HF": 0.9,
+        "pNN50_pct": 24,
+        "FC_media_lpm": 63
+      },
+      "otros_signos": {
+        "PA_mmHg": "106/64",
+        "peso_kg": 70,
+        "IMC": 26.1
+      },
+      "patron_correcto": "P9",
+      "razonamiento_clinico": "FC de 63 lpm con LF/HF de 0.9 están dentro del perfil P9. RMSSD de 34 ms indica tono vagal moderado, no excesivo. La frialdad persistente, baja reactividad al estrés y peristaltismo lento apuntan a un simpático que no genera suficiente respuesta termogénica ni metabólica. No es P4 porque no hay bradicardia ni signos de exceso vagal activo. El eje tiroideo, aunque sustituido, puede contribuir a la hipoactividad simpática.",
+      "tratamiento_sugerido": "Ejercicios de handgrip para activar respuesta simpática, ejercicio dosificado progresivo, contrastes térmicos con inmersión de manos en agua fría",
+      "dificultad": "facil"
+    },
+    {
+      "caso_id": "CASO-P10-1",
+      "paciente": {
+        "edad": 47,
+        "sexo": "M",
+        "motivo_consulta": "Cansancio crónico con sensación de falta de regulación interna",
+        "antecedentes": [
+          "Estrés crónico laboral de 10 años",
+          "Insomnio intermitente"
+        ]
+      },
+      "sintomas_actuales": [
+        "Cansancio persistente que no mejora con descanso",
+        "Variabilidad de la PA a lo largo del día",
+        "Mareos breves al cambiar de posición",
+        "Capacidad de esfuerzo reducida"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 18,
+        "SDNN_ms": 38,
+        "LF_HF": 1.8,
+        "pNN50_pct": 8,
+        "FC_media_lpm": 78
+      },
+      "otros_signos": {
+        "PA_mmHg": "128/82",
+        "peso_kg": 80,
+        "IMC": 26.0
+      },
+      "patron_correcto": "P10",
+      "razonamiento_clinico": "FC de 78 lpm (rango 70-85) con RMSSD de 18 ms (rango 15-25) configuran el perfil de fatiga barorrefleja. Los valores no son tan extremos como en P1 o P5, pero indican un sistema barorreflejo agotado que no regula bien. La variabilidad de PA y los mareos posturales breves reflejan esta inestabilidad barorrefleja. Se diferencia de P5 porque aquí el simpático no está crónicamente activado sino que el barorreflejo está fatigado.",
+      "tratamiento_sugerido": "Refuerzo vagal progresivo con biofeedback de HRV, entrenamiento de coherencia cardíaca a ritmo individualizado",
+      "dificultad": "facil"
+    },
+    {
+      "caso_id": "CASO-P10-2",
+      "paciente": {
+        "edad": 56,
+        "sexo": "F",
+        "motivo_consulta": "Palpitaciones intermitentes con exámenes cardiológicos normales",
+        "antecedentes": [
+          "Menopausia hace 4 años",
+          "Ansiedad situacional"
+        ]
+      },
+      "sintomas_actuales": [
+        "Palpitaciones sin patrón definido",
+        "Fluctuaciones de energía durante el día",
+        "Sensibilidad aumentada a cambios de temperatura",
+        "Ligera disnea con esfuerzos cotidianos"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 20,
+        "SDNN_ms": 42,
+        "LF_HF": 1.5,
+        "pNN50_pct": 10,
+        "FC_media_lpm": 76
+      },
+      "otros_signos": {
+        "PA_mmHg": "130/80",
+        "peso_kg": 67,
+        "IMC": 25.8
+      },
+      "patron_correcto": "P10",
+      "razonamiento_clinico": "RMSSD de 20 ms y FC de 76 lpm están dentro del rango P10 (RMSSD 15-25, FC 70-85). LF/HF de 1.5 indica un equilibrio inestable, ni claramente simpático ni parasimpático. Las palpitaciones sin patrón y las fluctuaciones energéticas son típicas de un barorreflejo fatigado que no estabiliza la regulación cardiovascular. No es P1 porque FC y LF/HF no alcanzan los umbrales de hiperactivación simpática.",
+      "tratamiento_sugerido": "Biofeedback HRV con refuerzo vagal progresivo, respiración coherente personalizada, ejercicio aeróbico suave y regular",
+      "dificultad": "facil"
+    },
+    {
+      "caso_id": "CASO-P10-3",
+      "paciente": {
+        "edad": 65,
+        "sexo": "M",
+        "motivo_consulta": "Deterioro progresivo de la tolerancia al ejercicio en los últimos 2 años",
+        "antecedentes": [
+          "Hipertensión controlada con IECA",
+          "Dislipidemia"
+        ]
+      },
+      "sintomas_actuales": [
+        "Disminución gradual de capacidad de esfuerzo",
+        "Respuesta tensional errática al ejercicio",
+        "Fatigabilidad vespertina",
+        "Sueño fragmentado sin causa aparente"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 16,
+        "SDNN_ms": 35,
+        "LF_HF": 1.6,
+        "pNN50_pct": 7,
+        "FC_media_lpm": 80
+      },
+      "otros_signos": {
+        "PA_mmHg": "134/84",
+        "peso_kg": 85,
+        "IMC": 27.8
+      },
+      "patron_correcto": "P10",
+      "razonamiento_clinico": "FC de 80 lpm y RMSSD de 16 ms encajan en el rango de fatiga barorrefleja. LF/HF de 1.6 muestra un equilibrio desplazado levemente hacia el simpático sin llegar a los umbrales de P1. La respuesta tensional errática al ejercicio es un signo cardinal de barorreflejo agotado: no consigue ajustar la PA de forma eficiente. La evolución progresiva en 2 años apunta a un deterioro gradual de la función barorrefleja.",
+      "tratamiento_sugerido": "Biofeedback de HRV para reforzar tono vagal, entrenamiento respiratorio a frecuencia individualizada, ejercicio aeróbico de baja carga regular",
+      "dificultad": "medio"
+    },
+    {
+      "caso_id": "CASO-P10-4",
+      "paciente": {
+        "edad": 39,
+        "sexo": "F",
+        "motivo_consulta": "Vértigos posicionales recurrentes sin patología vestibular",
+        "antecedentes": [
+          "Trabajadora nocturna desde hace 6 años",
+          "Consumo frecuente de bebidas energéticas"
+        ]
+      },
+      "sintomas_actuales": [
+        "Vértigos breves al cambiar de posición",
+        "Taquicardia intermitente sin patrón",
+        "Inestabilidad de la PA registrada en MAPA",
+        "Nauseas matutinas frecuentes"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 22,
+        "SDNN_ms": 40,
+        "LF_HF": 1.4,
+        "pNN50_pct": 12,
+        "FC_media_lpm": 74
+      },
+      "otros_signos": {
+        "PA_mmHg": "126/78",
+        "peso_kg": 60,
+        "IMC": 22.5
+      },
+      "patron_correcto": "P10",
+      "razonamiento_clinico": "RMSSD de 22 ms y FC de 74 lpm están en rango P10. LF/HF de 1.4 indica equilibrio simpático-vagal inestable. Los vértigos posicionales sin causa vestibular y la inestabilidad del MAPA son marcadores de un barorreflejo fatigado que no ajusta la perfusión cerebral al cambio postural. El trabajo nocturno y los estimulantes pueden haber agotado la capacidad reguladora barorrefleja. No es P-CRONO porque no hay inversión del gradiente LF/HF nocturno/diurno.",
+      "tratamiento_sugerido": "Refuerzo vagal progresivo con HRV biofeedback, protocolo de coherencia cardíaca, reducción gradual de estimulantes",
+      "dificultad": "dificil"
+    },
+    {
+      "caso_id": "CASO-P10-5",
+      "paciente": {
+        "edad": 72,
+        "sexo": "M",
+        "motivo_consulta": "Sensación de inestabilidad general sin hallazgos neurológicos",
+        "antecedentes": [
+          "Diabetes tipo 2 de 8 años",
+          "Cardiopatía isquémica estable"
+        ]
+      },
+      "sintomas_actuales": [
+        "Inestabilidad al caminar sin déficit neurológico",
+        "PA que oscila entre 120/70 y 150/90 en el mismo día",
+        "Fatiga precoz al subir escalones",
+        "Sudoración inadecuada al esfuerzo"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 15,
+        "SDNN_ms": 32,
+        "LF_HF": 1.9,
+        "pNN50_pct": 6,
+        "FC_media_lpm": 82
+      },
+      "otros_signos": {
+        "PA_mmHg": "136/86",
+        "peso_kg": 78,
+        "IMC": 26.9
+      },
+      "patron_correcto": "P10",
+      "razonamiento_clinico": "RMSSD de 15 ms y FC de 82 lpm están en los límites del rango P10 (RMSSD 15-25, FC 70-85). LF/HF de 1.9, cercano al umbral de P1 pero sin alcanzarlo, con oscilaciones de PA importantes que indican fatiga barorrefleja. La diabetes y la cardiopatía contribuyen al deterioro del arco barorreflejo. No es P14 porque el SDNN de 32 no está tan bajo y la FC está en rango P10. La sudoración inadecuada sugiere disregulación simpática parcial.",
+      "tratamiento_sugerido": "Biofeedback de HRV con protocolo de refuerzo vagal adaptado a cardiopatía, ejercicio supervisado de baja intensidad",
+      "dificultad": "dificil"
+    },
+    {
+      "caso_id": "CASO-P14-1",
+      "paciente": {
+        "edad": 60,
+        "sexo": "F",
+        "motivo_consulta": "Dolor difuso generalizado sin respuesta a analgésicos convencionales",
+        "antecedentes": [
+          "Fibromialgia de 8 años de evolución",
+          "Trastorno de ansiedad generalizada"
+        ]
+      },
+      "sintomas_actuales": [
+        "Dolor musculoesquelético difuso persistente",
+        "Rigidez matutina prolongada (>1h)",
+        "Respuesta plana al estrés físico y emocional",
+        "Sueño superficial sin fases profundas"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 10,
+        "SDNN_ms": 22,
+        "LF_HF": 1.3,
+        "pNN50_pct": 3,
+        "FC_media_lpm": 74
+      },
+      "otros_signos": {
+        "PA_mmHg": "122/78",
+        "peso_kg": 72,
+        "IMC": 27.7
+      },
+      "patron_correcto": "P14",
+      "razonamiento_clinico": "RMSSD de 10 ms (<15) y SDNN de 22 ms (<30) con FC de 74 lpm (rango 65-85) configuran rigidez autonómica global. LF/HF de 1.3 indica un equilibrio sin flexibilidad: ni sube ni baja adecuadamente. La respuesta plana al estrés es patognomónica de P14. Se diferencia de P1 porque la FC no supera 85 y el LF/HF no es elevado. No es P10 porque aquí el problema no es fatiga barorrefleja sino pérdida total de variabilidad autonómica.",
+      "tratamiento_sugerido": "Aumento de flexibilidad autonómica con variabilidad dosificada, balanceo rítmico suave, cambios posturales lentos y progresivos",
+      "dificultad": "facil"
+    },
+    {
+      "caso_id": "CASO-P14-2",
+      "paciente": {
+        "edad": 78,
+        "sexo": "M",
+        "motivo_consulta": "Deterioro funcional progresivo sin causa orgánica identificable",
+        "antecedentes": [
+          "Enfermedad renal crónica estadio 3",
+          "Sarcopenia moderada"
+        ]
+      },
+      "sintomas_actuales": [
+        "Pérdida de autonomía funcional gradual",
+        "Expresión facial hipomímica",
+        "Reactividad cardiovascular mínima ante estímulos",
+        "Termorregulación alterada"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 8,
+        "SDNN_ms": 18,
+        "LF_HF": 1.1,
+        "pNN50_pct": 2,
+        "FC_media_lpm": 72
+      },
+      "otros_signos": {
+        "PA_mmHg": "130/76",
+        "peso_kg": 64,
+        "IMC": 22.8
+      },
+      "patron_correcto": "P14",
+      "razonamiento_clinico": "RMSSD de 8 ms y SDNN de 18 ms son extremadamente bajos, reflejando pérdida severa de variabilidad. FC de 72 lpm dentro del rango P14 y LF/HF de 1.1 muestran un sistema que no modula. La hipomimia y la falta de reactividad cardiovascular indican rigidez autonómica global. En un paciente de 78 años con ERC, la variabilidad reducida es esperable pero la severidad indica un patrón P14 establecido.",
+      "tratamiento_sugerido": "Protocolo de variabilidad dosificada con estímulos sensoriales suaves, balanceo rítmico en silla, cambios posturales asistidos muy graduales",
+      "dificultad": "facil"
+    },
+    {
+      "caso_id": "CASO-P14-3",
+      "paciente": {
+        "edad": 53,
+        "sexo": "F",
+        "motivo_consulta": "Sensación de desconexión corporal con respuesta emocional aplanada",
+        "antecedentes": [
+          "Burnout diagnosticado hace 2 años",
+          "Trastorno depresivo mayor en remisión"
+        ]
+      },
+      "sintomas_actuales": [
+        "Alexitimia funcional progresiva",
+        "Ausencia de respuesta fisiológica al susto",
+        "Dolor crónico difuso de baja intensidad",
+        "Ciclo sueño-vigilia monótono sin variaciones"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 12,
+        "SDNN_ms": 24,
+        "LF_HF": 1.0,
+        "pNN50_pct": 4,
+        "FC_media_lpm": 70
+      },
+      "otros_signos": {
+        "PA_mmHg": "118/74",
+        "peso_kg": 64,
+        "IMC": 24.4
+      },
+      "patron_correcto": "P14",
+      "razonamiento_clinico": "RMSSD de 12 ms y SDNN de 24 ms están por debajo de los umbrales de P14. FC de 70 lpm y LF/HF de exactamente 1.0 indican un sistema autonómico rígido sin capacidad de modulación. La alexitimia y la ausencia de respuesta al susto son manifestaciones clínicas de esta rigidez autonómica. El burnout previo puede haber agotado la capacidad adaptativa del SNA. No es P10 porque el RMSSD está por debajo de 15, y no es P1 porque la FC y LF/HF no alcanzan umbrales simpáticos.",
+      "tratamiento_sugerido": "Introducción gradual de variabilidad con estímulos multimodales dosificados, balanceo rítmico, transiciones posturales lentas con acompañamiento",
+      "dificultad": "medio"
+    },
+    {
+      "caso_id": "CASO-P14-4",
+      "paciente": {
+        "edad": 67,
+        "sexo": "M",
+        "motivo_consulta": "Rigidez articular generalizada no inflamatoria que limita movilidad",
+        "antecedentes": [
+          "Artrosis generalizada",
+          "Diabetes tipo 2 de 12 años"
+        ]
+      },
+      "sintomas_actuales": [
+        "Rigidez muscular y articular sin inflamación activa",
+        "Respuesta mínima al ejercicio leve",
+        "Patrón respiratorio superficial y monótono",
+        "FC estable sin variación circadiana"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 9,
+        "SDNN_ms": 20,
+        "LF_HF": 1.2,
+        "pNN50_pct": 2,
+        "FC_media_lpm": 76
+      },
+      "otros_signos": {
+        "PA_mmHg": "126/80",
+        "peso_kg": 82,
+        "IMC": 28.0
+      },
+      "patron_correcto": "P14",
+      "razonamiento_clinico": "RMSSD de 9 ms y SDNN de 20 ms confirman variabilidad autonómica extremadamente baja. FC de 76 lpm estable con LF/HF de 1.2 muestran un sistema rígido. La FC sin variación circadiana es un hallazgo muy específico de P14: el SNA ha perdido la capacidad de oscilar. La diabetes de larga evolución contribuye a la neuropatía autonómica subyacente. El patrón respiratorio monótono refleja la rigidez autonómica a nivel respiratorio.",
+      "tratamiento_sugerido": "Variabilidad dosificada con ejercicios de ritmo cambiante, balanceo rítmico suave, cambios posturales progresivos con pausas",
+      "dificultad": "medio"
+    },
+    {
+      "caso_id": "CASO-P14-5",
+      "paciente": {
+        "edad": 43,
+        "sexo": "F",
+        "motivo_consulta": "Fatiga extrema resistente a todo tratamiento probado",
+        "antecedentes": [
+          "Síndrome de fatiga crónica de 5 años",
+          "Múltiples tratamientos sin respuesta"
+        ]
+      },
+      "sintomas_actuales": [
+        "Fatiga incapacitante que no responde a descanso ni a ejercicio",
+        "Variabilidad emocional mínima",
+        "Tono muscular uniformemente bajo",
+        "Respuesta pupilar lenta"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 14,
+        "SDNN_ms": 28,
+        "LF_HF": 1.1,
+        "pNN50_pct": 5,
+        "FC_media_lpm": 68
+      },
+      "otros_signos": {
+        "PA_mmHg": "114/72",
+        "peso_kg": 56,
+        "IMC": 21.3
+      },
+      "patron_correcto": "P14",
+      "razonamiento_clinico": "RMSSD de 14 ms (<15) y SDNN de 28 ms (<30) con FC de 68 lpm encuadran en P14. LF/HF de 1.1 refleja un sistema que ni activa ni frena adecuadamente. La respuesta pupilar lenta es un signo autonómico objetivo de rigidez global. A diferencia de P9, aquí el problema no es solo déficit simpático sino pérdida bilateral de flexibilidad (tanto simpática como parasimpática). La fatiga resistente a todo tratamiento es típica de esta rigidez autonómica global.",
+      "tratamiento_sugerido": "Introducción cuidadosa de estímulos variables, balanceo rítmico con cambios de tempo, transiciones posturales graduales, estimulación multisensorial suave",
+      "dificultad": "dificil"
+    },
+    {
+      "caso_id": "CASO-PCRONO-1",
+      "paciente": {
+        "edad": 35,
+        "sexo": "M",
+        "motivo_consulta": "Insomnio severo con somnolencia diurna paradójica",
+        "antecedentes": [
+          "Trabajador de turnos rotativos desde hace 4 años",
+          "Uso excesivo de pantallas nocturnas"
+        ]
+      },
+      "sintomas_actuales": [
+        "Imposibilidad de dormirse antes de las 3 AM",
+        "Alerta máxima a las 23h",
+        "Somnolencia intensa entre 10-14h",
+        "Apetito nocturno aumentado"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 28,
+        "SDNN_ms": 45,
+        "LF_HF_diurno": 1.8,
+        "LF_HF_nocturno": 2.5,
+        "pNN50_pct": 16,
+        "FC_media_lpm": 72
+      },
+      "otros_signos": {
+        "PA_mmHg": "124/78",
+        "peso_kg": 78,
+        "IMC": 24.8
+      },
+      "patron_correcto": "P-CRONO",
+      "razonamiento_clinico": "El dato clave es la inversión del gradiente LF/HF: nocturno (2.5) > diurno (1.8). Normalmente el simpático debe ser mayor de día. Esta inversión indica cronodisrupción circadiana. Los demás valores de HRV son relativamente normales, lo que descarta otros patrones. La alerta nocturna, somnolencia diurna y apetito nocturno son manifestaciones clínicas de un reloj biológico desincronizado por los turnos rotativos.",
+      "tratamiento_sugerido": "Anclaje matutino con exposición a luz intensa (>10000 lux) 30 min al despertar, horarios estrictos de comida y sueño, higiene lumínica nocturna con filtros ámbar",
+      "dificultad": "facil"
+    },
+    {
+      "caso_id": "CASO-PCRONO-2",
+      "paciente": {
+        "edad": 22,
+        "sexo": "F",
+        "motivo_consulta": "Imposibilidad de mantener un horario regular de sueño desde la adolescencia",
+        "antecedentes": [
+          "Retraso de fase del sueño diagnosticado",
+          "Estudiante universitaria con horarios irregulares"
+        ]
+      },
+      "sintomas_actuales": [
+        "Patrón de sueño libre que se retrasa cada día 1-2 horas",
+        "Rendimiento cognitivo máximo a partir de las 21h",
+        "Despertar penoso antes de las 11h",
+        "Trastornos digestivos irregulares"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 42,
+        "SDNN_ms": 60,
+        "LF_HF_diurno": 1.2,
+        "LF_HF_nocturno": 2.1,
+        "pNN50_pct": 28,
+        "FC_media_lpm": 68
+      },
+      "otros_signos": {
+        "PA_mmHg": "110/68",
+        "peso_kg": 54,
+        "IMC": 20.1
+      },
+      "patron_correcto": "P-CRONO",
+      "razonamiento_clinico": "LF/HF nocturno (2.1) > diurno (1.2) confirma inversión del gradiente circadiano autonómico. En una joven de 22 años los valores basales de HRV son buenos (RMSSD 42, SDNN 60), descartando patología autonómica intrínseca. El problema es exclusivamente cronobiológico: el reloj interno está desplazado, generando activación simpática cuando debería haber reposo vagal nocturno. Los trastornos digestivos irregulares son secundarios a la cronodisrupción.",
+      "tratamiento_sugerido": "Cronoterapia con avance progresivo de horario, exposición a luz matutina intensa, horarios de alimentación estrictos, restricción de luz azul nocturna",
+      "dificultad": "facil"
+    },
+    {
+      "caso_id": "CASO-PCRONO-3",
+      "paciente": {
+        "edad": 58,
+        "sexo": "M",
+        "motivo_consulta": "Hipertensión matutina severa que no responde a medicación vespertina",
+        "antecedentes": [
+          "HTA non-dipper confirmada por MAPA",
+          "Apnea del sueño moderada en tratamiento con CPAP"
+        ]
+      },
+      "sintomas_actuales": [
+        "Picos tensionales al despertar (>160/100)",
+        "Sueño fragmentado pese a CPAP",
+        "Fatiga diurna con activación nocturna",
+        "Sudoración nocturna sin causa hormonal"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 18,
+        "SDNN_ms": 34,
+        "LF_HF_diurno": 2.0,
+        "LF_HF_nocturno": 3.1,
+        "pNN50_pct": 7,
+        "FC_media_lpm": 78
+      },
+      "otros_signos": {
+        "PA_mmHg": "162/98",
+        "peso_kg": 92,
+        "IMC": 29.4
+      },
+      "patron_correcto": "P-CRONO",
+      "razonamiento_clinico": "LF/HF nocturno (3.1) >> diurno (2.0) muestra una inversión severa del gradiente circadiano. El perfil non-dipper del MAPA es la consecuencia clínica directa: la PA no desciende de noche porque el simpático permanece activo. Aunque el RMSSD bajo (18 ms) podría sugerir P1, la clave diagnóstica es la inversión circadiana. El simpático diurno elevado puede ser secundario a la falta de restauración nocturna, no primario.",
+      "tratamiento_sugerido": "Anclaje circadiano con luz matutina intensa, cronofarmacología con ajuste horario de medicación, higiene lumínica nocturna estricta, horarios regulares de sueño",
+      "dificultad": "dificil"
+    },
+    {
+      "caso_id": "CASO-PCRONO-4",
+      "paciente": {
+        "edad": 30,
+        "sexo": "F",
+        "motivo_consulta": "Trastornos digestivos que empeoran con los cambios de turno laboral",
+        "antecedentes": [
+          "Enfermera con turnos nocturnos frecuentes",
+          "Colon irritable diagnosticado"
+        ]
+      },
+      "sintomas_actuales": [
+        "Dolor abdominal y diarrea que coinciden con semanas de turno nocturno",
+        "Hambre a las 3 AM con inapetencia matutina",
+        "Humor inestable correlacionado con turnos",
+        "Menstruación irregular en los últimos 12 meses"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 32,
+        "SDNN_ms": 50,
+        "LF_HF_diurno": 1.5,
+        "LF_HF_nocturno": 2.3,
+        "pNN50_pct": 20,
+        "FC_media_lpm": 70
+      },
+      "otros_signos": {
+        "PA_mmHg": "116/72",
+        "peso_kg": 62,
+        "IMC": 23.4
+      },
+      "patron_correcto": "P-CRONO",
+      "razonamiento_clinico": "LF/HF nocturno (2.3) > diurno (1.5) confirma inversión circadiana. Los valores basales de HRV son aceptables, lo que indica que el SNA tiene capacidad funcional pero está cronodisrregulado. La correlación clínica es clara: los síntomas digestivos empeoran en turnos nocturnos cuando el sistema está activando simpático en vez de permitir reparación vagal nocturna. La irregularidad menstrual es otra consecuencia de la cronodisrupción neuroendocrina.",
+      "tratamiento_sugerido": "Estrategia de anclaje circadiano adaptada a turnos, exposición a luz intensa post-despertar, horarios fijos de alimentación, oscurecimiento ambiental pre-sueño",
+      "dificultad": "medio"
+    },
+    {
+      "caso_id": "CASO-PCRONO-5",
+      "paciente": {
+        "edad": 80,
+        "sexo": "M",
+        "motivo_consulta": "Deterioro cognitivo vespertino marcado con lucidez matutina relativa",
+        "antecedentes": [
+          "Deterioro cognitivo leve diagnosticado",
+          "Institucionalizado en residencia con poca luz natural"
+        ]
+      },
+      "sintomas_actuales": [
+        "Confusión vespertina (sundowning)",
+        "Activación motora nocturna con deambulación",
+        "Somnolencia diurna profunda",
+        "Irregularidad en ritmo de excreción"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 14,
+        "SDNN_ms": 26,
+        "LF_HF_diurno": 1.0,
+        "LF_HF_nocturno": 1.8,
+        "pNN50_pct": 5,
+        "FC_media_lpm": 74
+      },
+      "otros_signos": {
+        "PA_mmHg": "140/82",
+        "peso_kg": 66,
+        "IMC": 23.6
+      },
+      "patron_correcto": "P-CRONO",
+      "razonamiento_clinico": "LF/HF nocturno (1.8) > diurno (1.0) muestra inversión circadiana. Aunque los valores basales de HRV son bajos (RMSSD 14, SDNN 26, compatibles con P14), el fenómeno clínico dominante es la cronodisrupción: el sundowning y la deambulación nocturna son manifestaciones clásicas de pérdida de ritmo circadiano. La institucionalización con poca luz natural es un factor precipitante conocido. El abordaje prioritario debe ser cronobiológico antes de tratar la rigidez autonómica subyacente.",
+      "tratamiento_sugerido": "Exposición a luz blanca intensa matutina, horarios estrictos de actividad-descanso-alimentación, oscurecimiento ambiental vespertino progresivo, actividad física matutina regular",
+      "dificultad": "dificil"
+    },
+    {
+      "caso_id": "CASO-PGAIN-1",
+      "paciente": {
+        "edad": 28,
+        "sexo": "F",
+        "motivo_consulta": "Ataques de pánico recurrentes con hipersensibilidad a sensaciones corporales",
+        "antecedentes": [
+          "Trastorno de pánico diagnosticado",
+          "Sensibilidad elevada a fármacos"
+        ]
+      },
+      "sintomas_actuales": [
+        "Hiperconciencia del latido cardíaco",
+        "Reactividad exagerada ante estímulos sensoriales leves",
+        "Anticipación catastrófica ante sensaciones corporales normales",
+        "Hiperventilación ante mínima percepción de cambio fisiológico"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 18,
+        "SDNN_ms": 35,
+        "LF_HF": 2.2,
+        "pNN50_pct": 8,
+        "FC_media_lpm": 82
+      },
+      "otros_signos": {
+        "PA_mmHg": "128/80",
+        "peso_kg": 52,
+        "IMC": 19.8
+      },
+      "patron_correcto": "P-GAIN",
+      "razonamiento_clinico": "RMSSD de 18 ms (<25) con FC de 82 lpm (>75) configuran el perfil P-GAIN. LF/HF de 2.2 muestra activación simpática pero sin alcanzar los umbrales extremos de P1. La clave diagnóstica es la hipersensibilidad interoceptiva: la paciente detecta y amplifica señales corporales normales generando cascadas de activación. No es P1 porque la activación no es generalizada sino secundaria a la hiperganancia perceptiva. La sensibilidad a fármacos refuerza el perfil de ganancia aumentada.",
+      "tratamiento_sugerido": "Técnicas de focusing para recalibrar percepción interoceptiva, EMDR dosificado para desensibilización, ritmo externo predecible con metrónomo o balanceo",
+      "dificultad": "facil"
+    },
+    {
+      "caso_id": "CASO-PGAIN-2",
+      "paciente": {
+        "edad": 36,
+        "sexo": "M",
+        "motivo_consulta": "Intolerancia a múltiples sustancias y alimentos sin base alérgica demostrada",
+        "antecedentes": [
+          "Sensibilidad química múltiple en estudio",
+          "Intolerancia a histamina sospechada"
+        ]
+      },
+      "sintomas_actuales": [
+        "Reacciones desproporcionadas a olores, alimentos y químicos",
+        "Hipervigilancia constante ante potenciales desencadenantes",
+        "Somatizaciones múltiples cambiantes",
+        "Taquicardia ante exposición a olores fuertes"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 20,
+        "SDNN_ms": 38,
+        "LF_HF": 1.9,
+        "pNN50_pct": 10,
+        "FC_media_lpm": 78
+      },
+      "otros_signos": {
+        "PA_mmHg": "122/76",
+        "peso_kg": 70,
+        "IMC": 22.6
+      },
+      "patron_correcto": "P-GAIN",
+      "razonamiento_clinico": "RMSSD de 20 ms y FC de 78 lpm están dentro del perfil P-GAIN. El cuadro clínico es revelador: la respuesta exagerada ante estímulos mínimos (olores, alimentos) indica una ganancia interoceptiva aumentada. El sistema nervioso amplifica señales que normalmente no generarían respuesta autonómica. La hipervigilancia y las somatizaciones cambiantes refuerzan el diagnóstico. No es P1 porque la activación es reactiva y contextual, no basal y generalizada.",
+      "tratamiento_sugerido": "Focusing interoceptivo para reducir ganancia perceptiva, EMDR dosificado para desensibilización de estímulos, establecimiento de ritmos externos predecibles",
+      "dificultad": "medio"
+    },
+    {
+      "caso_id": "CASO-PGAIN-3",
+      "paciente": {
+        "edad": 51,
+        "sexo": "F",
+        "motivo_consulta": "Dolor torácico recurrente con múltiples visitas a urgencias y estudios negativos",
+        "antecedentes": [
+          "Hipocondría funcional",
+          "Catastrofismo elevado en escalas psicológicas"
+        ]
+      },
+      "sintomas_actuales": [
+        "Dolor precordial ante mínima variación de FC percibida",
+        "Automonitorización compulsiva de constantes",
+        "Ansiedad anticipatoria ante actividad física",
+        "Respuesta de alarma ante extrasístoles benignas"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 16,
+        "SDNN_ms": 32,
+        "LF_HF": 2.4,
+        "pNN50_pct": 6,
+        "FC_media_lpm": 84
+      },
+      "otros_signos": {
+        "PA_mmHg": "134/82",
+        "peso_kg": 68,
+        "IMC": 26.2
+      },
+      "patron_correcto": "P-GAIN",
+      "razonamiento_clinico": "RMSSD de 16 ms (<25) con FC de 84 lpm (>75) encajan en P-GAIN. LF/HF de 2.4 muestra activación simpática reactiva. La automonitorización compulsiva y la alarma ante extrasístoles benignas son la firma clínica de ganancia interoceptiva aumentada. La paciente no tiene una hiperactivación simpática basal (descartando P1) sino que su sistema amplifica cualquier señal cardíaca normal convirtiéndola en amenaza. El catastrofismo psicológico amplifica aún más el bucle.",
+      "tratamiento_sugerido": "Focusing para recalibrar percepción cardíaca, EMDR dosificado para trauma de urgencias previas, ritmo externo predecible con respiración guiada",
+      "dificultad": "medio"
+    },
+    {
+      "caso_id": "CASO-PGAIN-4",
+      "paciente": {
+        "edad": 24,
+        "sexo": "M",
+        "motivo_consulta": "Hiperreactividad emocional con somatizaciones múltiples desde la infancia",
+        "antecedentes": [
+          "Alta sensibilidad temperamental desde niño",
+          "Déficit de atención sin hiperactividad"
+        ]
+      },
+      "sintomas_actuales": [
+        "Respuesta emocional desproporcionada a estímulos ambientales",
+        "Dolor abdominal funcional ante estrés mínimo",
+        "Hiperventilación en lugares concurridos",
+        "Respuesta de sobresalto exagerada"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 22,
+        "SDNN_ms": 40,
+        "LF_HF": 1.8,
+        "pNN50_pct": 12,
+        "FC_media_lpm": 76
+      },
+      "otros_signos": {
+        "PA_mmHg": "118/72",
+        "peso_kg": 68,
+        "IMC": 21.5
+      },
+      "patron_correcto": "P-GAIN",
+      "razonamiento_clinico": "RMSSD de 22 ms y FC de 76 lpm (justo encima del umbral de 75) configuran P-GAIN. En un varón de 24 años estos valores de HRV serían bajos pero no alarmantes; la clave es la hiperreactividad clínica. La respuesta de sobresalto exagerada y la somatización ante estrés mínimo indican ganancia interoceptiva constitucional (desde la infancia). No es P1 porque los valores basales no son extremos y la activación es reactiva, no tónica.",
+      "tratamiento_sugerido": "Focusing progresivo para modular percepción interoceptiva, EMDR dosificado, establecimiento de ritmos externos con actividades rítmicas predecibles",
+      "dificultad": "dificil"
+    },
+    {
+      "caso_id": "CASO-PGAIN-5",
+      "paciente": {
+        "edad": 62,
+        "sexo": "F",
+        "motivo_consulta": "Reacciones adversas a múltiples medicamentos en dosis estándar",
+        "antecedentes": [
+          "Polisensibilidad farmacológica documentada",
+          "Síndrome de boca ardiente"
+        ]
+      },
+      "sintomas_actuales": [
+        "Efectos secundarios con dosis mínimas de cualquier fármaco",
+        "Percepción amplificada de sensaciones orales y gastrointestinales",
+        "Reactividad cutánea ante contacto con tejidos",
+        "Hiperalgesia difusa sin causa reumatológica"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 19,
+        "SDNN_ms": 36,
+        "LF_HF": 2.0,
+        "pNN50_pct": 9,
+        "FC_media_lpm": 80
+      },
+      "otros_signos": {
+        "PA_mmHg": "130/78",
+        "peso_kg": 58,
+        "IMC": 23.5
+      },
+      "patron_correcto": "P-GAIN",
+      "razonamiento_clinico": "RMSSD de 19 ms (<25) con FC de 80 lpm (>75) encuadran en P-GAIN. La polisensibilidad farmacológica es un marcador clínico potente de ganancia interoceptiva aumentada: el sistema amplifica la respuesta a dosis normales de medicamentos. El síndrome de boca ardiente, la reactividad cutánea y la hiperalgesia difusa confirman que múltiples canales sensoriales tienen la ganancia amplificada. Se descarta P14 porque aquí hay hiperreactividad, no rigidez.",
+      "tratamiento_sugerido": "Focusing para recalibración interoceptiva global, EMDR dosificado con enfoque en experiencias farmacológicas adversas, ritmo externo predecible y estable",
+      "dificultad": "facil"
+    },
+    {
+      "caso_id": "CASO-PMIX-1",
+      "paciente": {
+        "edad": 46,
+        "sexo": "M",
+        "motivo_consulta": "Síntomas autonómicos cambiantes que confunden a varios especialistas",
+        "antecedentes": [
+          "Fibromialgia y síndrome de fatiga crónica concomitantes",
+          "Múltiples diagnósticos previos descartados"
+        ]
+      },
+      "sintomas_actuales": [
+        "Taquicardia en unas sesiones y bradicardia en otras",
+        "Hipertensión un día e hipotensión al siguiente",
+        "Sudoración excesiva alternando con piel seca",
+        "Patrón sintomático impredecible"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 12,
+        "SDNN_ms": 25,
+        "LF_HF": 3.5,
+        "pNN50_pct": 5,
+        "FC_media_lpm": 94
+      },
+      "otros_signos": {
+        "PA_mmHg": "variable (100/60 a 150/95)",
+        "peso_kg": 80,
+        "IMC": 25.6
+      },
+      "patron_correcto": "P-MIX",
+      "razonamiento_clinico": "Los tres tests muestran perfiles radicalmente diferentes: simpático dominante (test 1), vagal dominante (test 2) y rigidez autonómica (test 3). Esta alternancia entre patrones es la definición de P-MIX (mixto disautonómico inestable). No se puede clasificar como un solo patrón porque el sistema oscila entre estados de forma impredecible. El abordaje debe ser secuencial, identificando el patrón dominante en cada sesión.",
+      "tratamiento_sugerido": "Abordaje secuencial por bucle dominante por sesión: si simpático, respiración lenta; si vagal, activación suave; si rígido, variabilidad dosificada",
+      "dificultad": "dificil",
+      "hrv_multi_test": {
+        "test_1": {
+          "RMSSD_ms": 12,
+          "LF_HF": 3.5,
+          "FC_media_lpm": 94,
+          "perfil": "simpático dominante"
+        },
+        "test_2": {
+          "RMSSD_ms": 50,
+          "LF_HF": 0.4,
+          "FC_media_lpm": 50,
+          "perfil": "vagal dominante"
+        },
+        "test_3": {
+          "RMSSD_ms": 10,
+          "LF_HF": 1.1,
+          "FC_media_lpm": 72,
+          "perfil": "rigidez autonómica"
+        }
+      }
+    },
+    {
+      "caso_id": "CASO-PMIX-2",
+      "paciente": {
+        "edad": 37,
+        "sexo": "F",
+        "motivo_consulta": "Disautonomía post-COVID con síntomas fluctuantes desde hace 2 años",
+        "antecedentes": [
+          "COVID-19 moderado hace 2 años",
+          "POTS diagnosticado pero con presentación atípica"
+        ]
+      },
+      "sintomas_actuales": [
+        "Taquicardia ortostática algunos días, bradicardia otros",
+        "Alternancias entre diarrea y estreñimiento severo",
+        "Episodios de sudoración profusa seguidos de días sin sudoración",
+        "Capacidad de ejercicio que varía dramáticamente entre días"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 16,
+        "SDNN_ms": 25,
+        "LF_HF": 2.8,
+        "pNN50_pct": 5,
+        "FC_media_lpm": 110
+      },
+      "otros_signos": {
+        "PA_mmHg": "variable (95/58 a 145/92)",
+        "peso_kg": 56,
+        "IMC": 20.7
+      },
+      "patron_correcto": "P-MIX",
+      "razonamiento_clinico": "Tres registros con perfiles completamente distintos: hiperactivación simpática ortostática, compensación vagal excesiva y un equilibrio inestable intermedio. La disautonomía post-COVID genera esta oscilación entre estados autonómicos porque el daño no es uniforme sino parcheado. El POTS atípico explica la taquicardia ortostática de un test pero no la bradicardia de otro. Solo P-MIX puede englobar esta presentación cambiante.",
+      "tratamiento_sugerido": "Evaluación del patrón dominante al inicio de cada sesión: protocolo simpático, vagal o de flexibilidad según hallazgo. Tratamiento secuencial adaptativo",
+      "dificultad": "dificil",
+      "hrv_multi_test": {
+        "test_1": {
+          "RMSSD_ms": 16,
+          "LF_HF": 2.8,
+          "FC_media_lpm": 110,
+          "perfil": "simpático hiperreactivo ortostático"
+        },
+        "test_2": {
+          "RMSSD_ms": 45,
+          "LF_HF": 0.5,
+          "FC_media_lpm": 54,
+          "perfil": "vagal compensador"
+        },
+        "test_3": {
+          "RMSSD_ms": 20,
+          "LF_HF": 1.2,
+          "FC_media_lpm": 76,
+          "perfil": "equilibrio inestable"
+        }
+      }
+    },
+    {
+      "caso_id": "CASO-PMIX-3",
+      "paciente": {
+        "edad": 69,
+        "sexo": "M",
+        "motivo_consulta": "Inestabilidad hemodinámica recurrente sin causa cardiológica clara",
+        "antecedentes": [
+          "Insuficiencia cardíaca con fracción de eyección preservada",
+          "Neuropatía diabética autonómica parcial"
+        ]
+      },
+      "sintomas_actuales": [
+        "Episodios de hipotensión súbita alternando con crisis hipertensivas",
+        "FC que oscila entre 55 y 100 lpm sin esfuerzo",
+        "Distensión abdominal variable",
+        "Respuesta impredecible a la medicación cardiovascular"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 9,
+        "SDNN_ms": 25,
+        "LF_HF": 3.8,
+        "pNN50_pct": 5,
+        "FC_media_lpm": 98
+      },
+      "otros_signos": {
+        "PA_mmHg": "variable (90/55 a 165/100)",
+        "peso_kg": 86,
+        "IMC": 28.6
+      },
+      "patron_correcto": "P-MIX",
+      "razonamiento_clinico": "Tres tests con tres perfiles: simpático (RMSSD 9, LF/HF 3.8, FC 98), rigidez global (RMSSD 8, LF/HF 1.0, FC 70) y vagal (RMSSD 35, LF/HF 0.6, FC 58). La neuropatía diabética autonómica parcial genera un daño heterogéneo que produce respuestas cambiantes según qué circuitos estén más o menos preservados. La respuesta impredecible a la medicación es típica de P-MIX: no hay un patrón estable sobre el que calibrar el tratamiento.",
+      "tratamiento_sugerido": "Abordaje sesión a sesión según evaluación inicial: simpatolítico si dominante simpático, activación si vagal, variabilidad si rígido. Monitorización continua",
+      "dificultad": "dificil",
+      "hrv_multi_test": {
+        "test_1": {
+          "RMSSD_ms": 9,
+          "LF_HF": 3.8,
+          "FC_media_lpm": 98,
+          "perfil": "hiperactivación simpática"
+        },
+        "test_2": {
+          "RMSSD_ms": 8,
+          "LF_HF": 1.0,
+          "FC_media_lpm": 70,
+          "perfil": "rigidez global"
+        },
+        "test_3": {
+          "RMSSD_ms": 35,
+          "LF_HF": 0.6,
+          "FC_media_lpm": 58,
+          "perfil": "vagal dominante"
+        }
+      }
+    },
+    {
+      "caso_id": "CASO-PMIX-4",
+      "paciente": {
+        "edad": 31,
+        "sexo": "F",
+        "motivo_consulta": "Crisis de ansiedad alternando con episodios de letargia profunda",
+        "antecedentes": [
+          "Trastorno bipolar tipo II estabilizado con litio",
+          "Síndrome de Ehlers-Danlos hiperlaxo"
+        ]
+      },
+      "sintomas_actuales": [
+        "Episodios de activación extrema con taquicardia y sudoración",
+        "Períodos de letargia con bradicardia y frialdad",
+        "Transiciones bruscas entre estados sin desencadenante claro",
+        "Hiperlaxitud con propiocepción alterada"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 14,
+        "SDNN_ms": 25,
+        "LF_HF": 3.2,
+        "pNN50_pct": 5,
+        "FC_media_lpm": 92
+      },
+      "otros_signos": {
+        "PA_mmHg": "variable (95/60 a 140/88)",
+        "peso_kg": 50,
+        "IMC": 18.7
+      },
+      "patron_correcto": "P-MIX",
+      "razonamiento_clinico": "Tres registros muestran oscilación entre simpático dominante (FC 92, LF/HF 3.2), hipervagal (FC 48, LF/HF 0.3) y un estado intermedio inestable. El Ehlers-Danlos hiperlaxo es un conocido generador de disautonomía mixta por la laxitud vascular y tisular. Las transiciones bruscas sin desencadenante son la firma de P-MIX. El trastorno bipolar puede compartir substrato con la inestabilidad autonómica. No se puede asignar un patrón único.",
+      "tratamiento_sugerido": "Evaluación autonómica al inicio de cada sesión, abordaje del bucle dominante: respiración para simpático, activación para vagal, estabilización para mixto",
+      "dificultad": "medio",
+      "hrv_multi_test": {
+        "test_1": {
+          "RMSSD_ms": 14,
+          "LF_HF": 3.2,
+          "FC_media_lpm": 92,
+          "perfil": "simpático dominante"
+        },
+        "test_2": {
+          "RMSSD_ms": 52,
+          "LF_HF": 0.3,
+          "FC_media_lpm": 48,
+          "perfil": "hipervagal"
+        },
+        "test_3": {
+          "RMSSD_ms": 24,
+          "LF_HF": 1.6,
+          "FC_media_lpm": 80,
+          "perfil": "mixto intermedio"
+        }
+      }
+    },
+    {
+      "caso_id": "CASO-PMIX-5",
+      "paciente": {
+        "edad": 55,
+        "sexo": "M",
+        "motivo_consulta": "Síntomas neurovegetativos erráticos que empeoran con cambios de estación",
+        "antecedentes": [
+          "Esclerosis múltiple remitente-recurrente",
+          "Lesiones desmielinizantes en tronco cerebral"
+        ]
+      },
+      "sintomas_actuales": [
+        "Fluctuaciones de FC no relacionadas con actividad",
+        "Episodios de retención urinaria alternando con urgencia",
+        "Sudoración hemicorporal derecha intermitente",
+        "Parestesias cambiantes en distribución"
+      ],
+      "hrv_metricas": {
+        "RMSSD_ms": 11,
+        "SDNN_ms": 25,
+        "LF_HF": 2.6,
+        "pNN50_pct": 5,
+        "FC_media_lpm": 88
+      },
+      "otros_signos": {
+        "PA_mmHg": "variable (105/65 a 148/92)",
+        "peso_kg": 76,
+        "IMC": 24.5
+      },
+      "patron_correcto": "P-MIX",
+      "razonamiento_clinico": "Tres evaluaciones con perfiles divergentes: simpático moderado, vagal dominante y rigidez autonómica. Las lesiones desmielinizantes en tronco cerebral explican la disautonomía mixta: según qué circuitos estén activos o inhibidos por la inflamación/desmielinización, el patrón autonómico cambia. La sudoración hemicorporal es un signo de lesión asimétrica central. El empeoramiento estacional se correlaciona con la actividad inflamatoria de la EM.",
+      "tratamiento_sugerido": "Abordaje secuencial adaptado a cada sesión según patrón dominante identificado. Coordinación con neurología para ajustar según actividad de la EM",
+      "dificultad": "medio",
+      "hrv_multi_test": {
+        "test_1": {
+          "RMSSD_ms": 11,
+          "LF_HF": 2.6,
+          "FC_media_lpm": 88,
+          "perfil": "simpático moderado"
+        },
+        "test_2": {
+          "RMSSD_ms": 40,
+          "LF_HF": 0.7,
+          "FC_media_lpm": 56,
+          "perfil": "vagal dominante"
+        },
+        "test_3": {
+          "RMSSD_ms": 13,
+          "LF_HF": 1.0,
+          "FC_media_lpm": 74,
+          "perfil": "autonómica rígida"
+        }
+      }
+    }
+  ]
+}

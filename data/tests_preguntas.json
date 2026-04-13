@@ -1,0 +1,699 @@
+{
+  "schema_version": "1.0",
+  "generado": "2026-04-13T23:30:00Z",
+  "total_preguntas": 48,
+  "modulos": {
+    "M1": {
+      "nombre": "Fundamentos SNA-HRV",
+      "preguntas": [
+        {
+          "id": "M1T01",
+          "pregunta": "¿Cuál es la principal rama del sistema nervioso autónomo responsable de la respuesta de 'lucha o huida'?",
+          "opciones": {
+            "A": "Sistema nervioso parasimpático",
+            "B": "Sistema nervioso simpático",
+            "C": "Sistema nervioso entérico",
+            "D": "Sistema nervioso somático"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "El sistema nervioso simpático activa la respuesta de lucha o huida, aumentando la frecuencia cardíaca, la presión arterial y la liberación de catecolaminas para preparar al organismo ante una amenaza.",
+          "nivel": "facil",
+          "concepto_evaluado": "Ramas del SNA"
+        },
+        {
+          "id": "M1T02",
+          "pregunta": "¿Qué mide el parámetro RMSSD en un análisis de variabilidad de la frecuencia cardíaca?",
+          "opciones": {
+            "A": "La actividad simpática a largo plazo",
+            "B": "La variabilidad latido a latido mediada por el nervio vago",
+            "C": "La frecuencia cardíaca máxima durante el ejercicio",
+            "D": "El volumen sistólico del ventrículo izquierdo"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "RMSSD (Root Mean Square of Successive Differences) refleja la actividad parasimpática vagal al medir las diferencias entre intervalos R-R consecutivos. Es el marcador temporal más fiable de tono vagal.",
+          "nivel": "facil",
+          "concepto_evaluado": "Métricas temporales de HRV"
+        },
+        {
+          "id": "M1T03",
+          "pregunta": "Un paciente presenta un RMSSD de 45 ms y un pNN50 del 18%. ¿Qué indica esto sobre su tono vagal?",
+          "opciones": {
+            "A": "Tono vagal severamente deprimido",
+            "B": "Tono vagal adecuado y saludable",
+            "C": "Predominio simpático marcado",
+            "D": "Disfunción barorrefleja"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "Un RMSSD de 45 ms está dentro de rangos saludables (>30 ms se considera adecuado) y un pNN50 del 18% refleja buena modulación parasimpática. Ambos valores indican un tono vagal funcional.",
+          "nivel": "facil",
+          "concepto_evaluado": "Interpretación de valores RMSSD y pNN50"
+        },
+        {
+          "id": "M1T04",
+          "pregunta": "¿Qué diferencia fundamental existe entre RMSSD y SDNN como métricas de HRV?",
+          "opciones": {
+            "A": "Ambas miden exclusivamente actividad simpática",
+            "B": "RMSSD refleja modulación vagal a corto plazo, mientras que SDNN refleja variabilidad global (simpática + parasimpática)",
+            "C": "SDNN mide solo actividad parasimpática y RMSSD mide actividad simpática",
+            "D": "No hay diferencia clínica significativa entre ambas"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "RMSSD captura cambios rápidos latido a latido mediados por el vago, mientras que SDNN incluye toda la variabilidad del registro, reflejando influencias simpáticas y parasimpáticas combinadas.",
+          "nivel": "medio",
+          "concepto_evaluado": "Diferencias entre métricas temporales HRV"
+        },
+        {
+          "id": "M1T05",
+          "pregunta": "¿Qué representa un ratio LF/HF de 3.5 en un registro de HRV en reposo?",
+          "opciones": {
+            "A": "Equilibrio autonómico perfecto",
+            "B": "Predominio parasimpático marcado",
+            "C": "Predominio simpático significativo sobre el parasimpático",
+            "D": "Artefacto técnico sin valor clínico"
+          },
+          "respuesta_correcta": "C",
+          "explicacion": "Un ratio LF/HF >2 indica predominio simpático. Un valor de 3.5 en reposo señala una activación simpática significativa, ya que en condiciones normales de reposo este ratio debería estar más cercano a 1.",
+          "nivel": "medio",
+          "concepto_evaluado": "Interpretación del ratio LF/HF"
+        },
+        {
+          "id": "M1T06",
+          "pregunta": "¿Cuál es la función principal del nervio vago en la regulación cardíaca?",
+          "opciones": {
+            "A": "Aumentar la contractilidad ventricular",
+            "B": "Reducir la frecuencia cardíaca mediante liberación de acetilcolina en el nodo sinusal",
+            "C": "Dilatar las arterias coronarias",
+            "D": "Activar la médula suprarrenal"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "El nervio vago (X par craneal) libera acetilcolina en el nodo sinoauricular, reduciendo la frecuencia de disparo y por tanto la frecuencia cardíaca. Es el principal efector parasimpático sobre el corazón.",
+          "nivel": "medio",
+          "concepto_evaluado": "Neuroanatomía funcional del nervio vago"
+        },
+        {
+          "id": "M1T07",
+          "pregunta": "En un registro de HRV de 24 horas, ¿qué patrón circadiano se espera en una persona sana?",
+          "opciones": {
+            "A": "LF/HF elevado de noche y bajo de día",
+            "B": "LF/HF elevado de día y bajo de noche con aumento de RMSSD nocturno",
+            "C": "RMSSD constante durante las 24 horas",
+            "D": "SDNN más alto de día que de noche"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "El ritmo circadiano autonómico normal muestra predominio simpático diurno (LF/HF alto) y predominio vagal nocturno (LF/HF bajo, RMSSD alto). Esta alternancia refleja una regulación circadiana saludable.",
+          "nivel": "medio",
+          "concepto_evaluado": "Ritmo circadiano autonómico"
+        },
+        {
+          "id": "M1T08",
+          "pregunta": "Un registro de HRV muestra SDNN de 120 ms pero RMSSD de 12 ms. ¿Cómo interpretas esta discrepancia?",
+          "opciones": {
+            "A": "Error de medición, los valores son incompatibles",
+            "B": "La variabilidad total es alta pero dominada por oscilaciones lentas simpáticas, con pobre modulación vagal rápida",
+            "C": "Indica un tono parasimpático excelente",
+            "D": "Es un patrón normal en deportistas"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "Un SDNN alto con RMSSD bajo indica que la variabilidad global existe pero está dominada por componentes de baja frecuencia (simpáticos). La modulación vagal rápida latido a latido (RMSSD) está deprimida, sugiriendo disbalance autonómico.",
+          "nivel": "medio",
+          "concepto_evaluado": "Interpretación combinada SDNN-RMSSD"
+        },
+        {
+          "id": "M1T09",
+          "pregunta": "¿Por qué se considera que un RMSSD menor a 20 ms es clínicamente relevante?",
+          "opciones": {
+            "A": "Porque indica exceso de actividad parasimpática",
+            "B": "Porque refleja una modulación vagal deprimida asociada a mayor riesgo cardiovascular y disregulación autonómica",
+            "C": "Porque es normal solo en deportistas de élite",
+            "D": "Porque indica que el registro tiene artefactos"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "Un RMSSD <20 ms indica baja variabilidad vagal, asociada en la literatura a mayor riesgo de eventos cardiovasculares, mortalidad y disfunción autonómica. Es un umbral clínico clave en la evaluación de HRV.",
+          "nivel": "medio",
+          "concepto_evaluado": "Umbrales clínicos de RMSSD"
+        },
+        {
+          "id": "M1T10",
+          "pregunta": "Un paciente tiene FC media de 78 lpm, RMSSD de 22 ms, SDNN de 38 ms, LF/HF de 2.8 y pNN50 de 4%. ¿Cuál es la interpretación global más precisa?",
+          "opciones": {
+            "A": "Equilibrio autonómico normal con buena variabilidad",
+            "B": "Predominio parasimpático con bradicardia funcional",
+            "C": "Predominio simpático con variabilidad global reducida y modulación vagal deprimida",
+            "D": "Hipertonía vagal compensatoria"
+          },
+          "respuesta_correcta": "C",
+          "explicacion": "Todos los indicadores apuntan a predominio simpático: LF/HF>2, RMSSD limítrofe bajo, SDNN<40 (variabilidad global reducida), pNN50<5% (pobre modulación vagal) y FC en rango superior normal. Es un perfil de disbalance simpático-vagal.",
+          "nivel": "dificil",
+          "concepto_evaluado": "Interpretación integral de métricas HRV"
+        },
+        {
+          "id": "M1T11",
+          "pregunta": "En la prueba ortostática (cambio de decúbito a bipedestación), ¿qué respuesta autonómica se considera fisiológica?",
+          "opciones": {
+            "A": "Descenso de FC con aumento de RMSSD",
+            "B": "Aumento de FC de 10-30 lpm con descenso de RMSSD y aumento transitorio de LF/HF, con recuperación en menos de 3 minutos",
+            "C": "FC sin cambios y RMSSD duplicado",
+            "D": "Aumento de FC mayor a 40 lpm sostenido más de 5 minutos"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "La respuesta ortostática normal implica activación simpática transitoria (aumento FC 10-30 lpm, descenso RMSSD, aumento LF/HF) seguida de estabilización barorrefleja en menos de 3 minutos. Respuestas exageradas o prolongadas sugieren disfunción.",
+          "nivel": "dificil",
+          "concepto_evaluado": "Respuesta ortostática autonómica fisiológica"
+        },
+        {
+          "id": "M1T12",
+          "pregunta": "¿Por qué la banda de alta frecuencia (HF: 0.15-0.40 Hz) del análisis espectral de HRV se asocia específicamente con la actividad parasimpática?",
+          "opciones": {
+            "A": "Porque las fibras simpáticas solo transmiten a frecuencias bajas",
+            "B": "Porque la acetilcolina tiene un tiempo de acción rápido que permite modulación latido a latido sincronizada con la respiración (arritmia sinusal respiratoria)",
+            "C": "Porque el equipo de medición solo detecta señales parasimpáticas en esa banda",
+            "D": "Porque la noradrenalina actúa en frecuencias altas"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "La acetilcolina vagal se degrada rápidamente por la acetilcolinesterasa, permitiendo modulación rápida de la FC sincronizada con la respiración (arritmia sinusal respiratoria, 0.15-0.40 Hz). La noradrenalina simpática actúa más lento, modulando en frecuencias bajas.",
+          "nivel": "dificil",
+          "concepto_evaluado": "Base neurofisiológica del análisis espectral HRV"
+        }
+      ]
+    },
+    "M2": {
+      "nombre": "Fisiopatología y Disautonomías",
+      "preguntas": [
+        {
+          "id": "M2T01",
+          "pregunta": "¿Qué es una disautonomía?",
+          "opciones": {
+            "A": "Una enfermedad exclusiva del sistema nervioso central",
+            "B": "Un trastorno de la regulación del sistema nervioso autónomo que altera el equilibrio simpático-parasimpático",
+            "C": "Una patología muscular de origen periférico",
+            "D": "Un tipo de arritmia cardíaca congénita"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "La disautonomía engloba cualquier alteración funcional o estructural del SNA que compromete la regulación homeostática del equilibrio simpático-parasimpático, afectando múltiples sistemas orgánicos.",
+          "nivel": "facil",
+          "concepto_evaluado": "Definición de disautonomía"
+        },
+        {
+          "id": "M2T02",
+          "pregunta": "¿Cuál de las siguientes es una manifestación clínica típica del predominio simpático crónico?",
+          "opciones": {
+            "A": "Bradicardia en reposo",
+            "B": "Taquicardia en reposo, hipertensión, insomnio y tensión muscular generalizada",
+            "C": "Hipotensión ortostática severa",
+            "D": "Aumento de la motilidad intestinal"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "El predominio simpático crónico se manifiesta con taquicardia basal, hipertensión, alteraciones del sueño y aumento del tono muscular, entre otros. Refleja una activación sostenida del eje simpático-adrenal.",
+          "nivel": "facil",
+          "concepto_evaluado": "Clínica del predominio simpático"
+        },
+        {
+          "id": "M2T03",
+          "pregunta": "¿Qué efecto tiene el estrés crónico sobre la HRV?",
+          "opciones": {
+            "A": "Aumenta el RMSSD y mejora la variabilidad",
+            "B": "No tiene ningún efecto medible",
+            "C": "Reduce RMSSD y SDNN progresivamente por supresión vagal y activación simpática sostenida",
+            "D": "Solo afecta al ratio LF/HF sin modificar otros parámetros"
+          },
+          "respuesta_correcta": "C",
+          "explicacion": "El estrés crónico activa el eje HPA y el simpático de forma sostenida, suprimiendo el tono vagal. Esto se refleja en descenso progresivo de RMSSD, SDNN y pNN50, con aumento del ratio LF/HF.",
+          "nivel": "facil",
+          "concepto_evaluado": "Impacto del estrés crónico en HRV"
+        },
+        {
+          "id": "M2T04",
+          "pregunta": "¿Qué mecanismo fisiopatológico explica la hipotensión ortostática en pacientes con neuropatía autonómica?",
+          "opciones": {
+            "A": "Exceso de actividad vagal sobre el corazón",
+            "B": "Fallo en la vasoconstricción simpática refleja al ponerse de pie, con incapacidad de mantener el retorno venoso",
+            "C": "Hiperactividad del sistema renina-angiotensina",
+            "D": "Exceso de producción de óxido nítrico"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "En la neuropatía autonómica, las fibras simpáticas vasoconstrictoras están dañadas. Al ponerse de pie, no se produce la vasoconstricción refleja necesaria para compensar el desplazamiento gravitacional de sangre, causando hipotensión.",
+          "nivel": "medio",
+          "concepto_evaluado": "Fisiopatología de la hipotensión ortostática"
+        },
+        {
+          "id": "M2T05",
+          "pregunta": "Un paciente con fibromialgia muestra RMSSD de 14 ms, SDNN de 28 ms y LF/HF de 3.2. ¿Qué patrón autonómico predomina?",
+          "opciones": {
+            "A": "Hipertonía vagal",
+            "B": "Equilibrio autonómico normal",
+            "C": "Hiperactividad simpática con supresión vagal severa",
+            "D": "Cronodisrupción circadiana"
+          },
+          "respuesta_correcta": "C",
+          "explicacion": "Los valores muestran RMSSD<20 (supresión vagal), SDNN<30 (variabilidad global muy reducida) y LF/HF>2 (predominio simpático). Este perfil de hiperactividad simpática con pobre tono vagal es frecuente en fibromialgia.",
+          "nivel": "medio",
+          "concepto_evaluado": "HRV en dolor crónico"
+        },
+        {
+          "id": "M2T06",
+          "pregunta": "¿Cuál es el papel del barorreflejo arterial en la regulación autonómica?",
+          "opciones": {
+            "A": "Regular la temperatura corporal",
+            "B": "Detectar cambios de presión arterial y ajustar la frecuencia cardíaca y el tono vascular mediante feedback negativo simpático-vagal",
+            "C": "Controlar la secreción de insulina",
+            "D": "Regular el flujo sanguíneo cerebral independientemente de la presión arterial"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "Los barorreceptores carotídeos y aórticos detectan cambios de presión y modulan la respuesta autonómica: ante hipertensión activan el vago (bradicardia), ante hipotensión activan el simpático (taquicardia y vasoconstricción).",
+          "nivel": "medio",
+          "concepto_evaluado": "Función barorrefleja"
+        },
+        {
+          "id": "M2T07",
+          "pregunta": "¿Por qué la diabetes mellitus tipo 2 de larga evolución se asocia con reducción de HRV?",
+          "opciones": {
+            "A": "Por efecto directo de la insulina sobre el nodo sinusal",
+            "B": "Por neuropatía autonómica diabética que daña fibras simpáticas y parasimpáticas por hiperglucemia crónica y estrés oxidativo",
+            "C": "Por el uso de metformina",
+            "D": "Por la obesidad asociada exclusivamente"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "La hiperglucemia crónica genera estrés oxidativo, acumulación de productos de glicación avanzada y daño microvascular que destruye progresivamente las fibras autonómicas. Primero se afectan las parasimpáticas (más largas y mielinizadas).",
+          "nivel": "medio",
+          "concepto_evaluado": "Neuropatía autonómica diabética"
+        },
+        {
+          "id": "M2T08",
+          "pregunta": "¿Qué diferencia fisiopatológica existe entre una taquicardia sinusal por ansiedad y una taquicardia por POTS (síndrome de taquicardia ortostática postural)?",
+          "opciones": {
+            "A": "No hay ninguna diferencia, ambas son psicógenas",
+            "B": "La taquicardia por ansiedad es constante; la de POTS solo aparece en decúbito",
+            "C": "La de POTS se desencadena específicamente por el ortostatismo (>30 lpm de aumento o FC>120 al ponerse de pie) por disfunción barorrefleja, mientras la de ansiedad es mediada por activación simpática central",
+            "D": "La de POTS siempre cursa con hipertensión arterial"
+          },
+          "respuesta_correcta": "C",
+          "explicacion": "El POTS se define por un aumento de FC >30 lpm al ponerse de pie (o FC>120) por disfunción autonómica barorrefleja y/o hipovolemia. La taquicardia ansiosa es por activación simpática central y no requiere cambio postural.",
+          "nivel": "medio",
+          "concepto_evaluado": "Diagnóstico diferencial de taquicardias autonómicas"
+        },
+        {
+          "id": "M2T09",
+          "pregunta": "Un paciente presenta HRV con RMSSD de 55 ms, LF/HF de 0.6, FC media de 52 lpm y episodios de síncope vasovagal. ¿Qué mecanismo fisiopatológico subyace?",
+          "opciones": {
+            "A": "Insuficiencia simpática primaria",
+            "B": "Hipertonía vagal con respuesta vasodepresora exagerada ante estímulos específicos que causa hipotensión y bradicardia",
+            "C": "Bloqueo auriculoventricular de tercer grado",
+            "D": "Estenosis aórtica severa"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "El perfil muestra tono vagal alto (RMSSD>30, LF/HF<1, FC<60). En el síncope vasovagal, una activación vagal exagerada produce bradicardia y vasodilatación súbita, causando hipotensión y pérdida de consciencia.",
+          "nivel": "dificil",
+          "concepto_evaluado": "Síncope vasovagal y tono vagal"
+        },
+        {
+          "id": "M2T10",
+          "pregunta": "¿Cómo se manifiesta la disfunción autonómica en el eje esplácnico y qué repercusión tiene sobre la HRV?",
+          "opciones": {
+            "A": "No tiene relación con la HRV",
+            "B": "Produce únicamente síntomas digestivos sin impacto cardiovascular",
+            "C": "La hipertonía simpática esplácnica desvía flujo sanguíneo del territorio visceral, contribuye a hipertensión portal funcional y se refleja en LF/HF elevado persistente con recuperación ortostática lenta",
+            "D": "Mejora la variabilidad cardíaca por aumento del retorno venoso"
+          },
+          "respuesta_correcta": "C",
+          "explicacion": "El eje simpático esplácnico regula el flujo visceral. Su hiperactividad causa vasoconstricción esplácnica sostenida, redistribución de flujo y se manifiesta en HRV como LF/HF elevado persistente, especialmente con recuperación ortostática prolongada (>3 min).",
+          "nivel": "dificil",
+          "concepto_evaluado": "Eje simpático esplácnico y HRV"
+        },
+        {
+          "id": "M2T11",
+          "pregunta": "Un paciente con dolor crónico lumbar de 3 años presenta: RMSSD 11 ms, SDNN 25 ms, LF/HF 4.1, FC 92 lpm, cortisol matutino elevado. ¿Cuál es la interpretación neuroautonómica más completa?",
+          "opciones": {
+            "A": "Valores normales para un paciente con dolor",
+            "B": "Sensibilización central con hiperactivación simpático-adrenal sostenida, supresión vagal profunda y desregulación del eje HPA, compatible con rigidez autonómica por dolor crónico",
+            "C": "Predominio parasimpático compensatorio",
+            "D": "Cronodisrupción aislada sin relevancia clínica"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "El dolor crónico genera sensibilización central que mantiene la activación simpática (FC 92, LF/HF 4.1), suprime el vago (RMSSD 11) y desregula el eje HPA (cortisol elevado). La rigidez autonómica (SDNN 25) refleja pérdida de capacidad adaptativa.",
+          "nivel": "dificil",
+          "concepto_evaluado": "Neurofisiología del dolor crónico y disautonomía"
+        },
+        {
+          "id": "M2T12",
+          "pregunta": "¿Qué papel juega la inflamación sistémica de bajo grado en la reducción de la HRV?",
+          "opciones": {
+            "A": "Las citoquinas proinflamatorias no tienen receptores en el SNA",
+            "B": "La inflamación solo afecta a la HRV si hay fiebre",
+            "C": "Las citoquinas proinflamatorias (IL-6, TNF-α) activan aferencias vagales y el eje HPA, generando un ciclo de activación simpática, supresión vagal y reducción de HRV que perpetúa la inflamación",
+            "D": "La inflamación aumenta la HRV por vasodilatación generalizada"
+          },
+          "respuesta_correcta": "C",
+          "explicacion": "Existe un bucle bidireccional: la inflamación activa aferencias vagales y el eje HPA, aumentando el tono simpático. A su vez, la pérdida de tono vagal eferente reduce el reflejo antiinflamatorio colinérgico, perpetuando la inflamación y la baja HRV.",
+          "nivel": "medio",
+          "concepto_evaluado": "Interacción neuroinmune y HRV"
+        }
+      ]
+    },
+    "M3": {
+      "nombre": "Patrones Diagnósticos y Algoritmos",
+      "preguntas": [
+        {
+          "id": "M3T01",
+          "pregunta": "¿Cuántos patrones diagnósticos componen el sistema de clasificación de disautonomías utilizado en este protocolo?",
+          "opciones": {
+            "A": "5 patrones",
+            "B": "7 patrones",
+            "C": "9 patrones",
+            "D": "12 patrones"
+          },
+          "respuesta_correcta": "C",
+          "explicacion": "El sistema utiliza 9 patrones diagnósticos: P1, P4, P5, P9, P10, P14, P-CRONO, P-GAIN y P-MIX, cada uno con criterios numéricos específicos de HRV para su identificación.",
+          "nivel": "facil",
+          "concepto_evaluado": "Estructura del sistema de patrones"
+        },
+        {
+          "id": "M3T02",
+          "pregunta": "Un paciente muestra: RMSSD 16 ms, SDNN 35 ms, LF/HF 2.8, FC 90 lpm. ¿A qué patrón corresponde?",
+          "opciones": {
+            "A": "P4 - Hipervagal compensador",
+            "B": "P1 - Hiperactividad simpática generalizada",
+            "C": "P9 - Simpático hipoactivo",
+            "D": "P14 - Rigidez autonómica global"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "Los criterios de P1 son: RMSSD<20 ms (cumple: 16), SDNN<40 ms (cumple: 35), LF/HF>2 (cumple: 2.8), FC>85 lpm (cumple: 90). Todos los criterios se satisfacen para hiperactividad simpática generalizada.",
+          "nivel": "facil",
+          "concepto_evaluado": "Identificación del patrón P1"
+        },
+        {
+          "id": "M3T03",
+          "pregunta": "¿Cuáles son los criterios numéricos del patrón P4 (Hipervagal compensador)?",
+          "opciones": {
+            "A": "RMSSD<20, LF/HF>2, FC>85",
+            "B": "RMSSD>30, LF/HF<1, FC<60",
+            "C": "RMSSD 15-25, FC 70-85",
+            "D": "RMSSD<15, SDNN<30, FC 65-85"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "El patrón P4 (Hipervagal compensador) se define por tono vagal elevado: RMSSD>30 ms, ratio LF/HF<1 (predominio parasimpático) y FC<60 lpm (bradicardia vagal).",
+          "nivel": "facil",
+          "concepto_evaluado": "Criterios numéricos del patrón P4"
+        },
+        {
+          "id": "M3T04",
+          "pregunta": "¿Qué diferencia al patrón P5 (Hipertonía simpática sostenida barorrefleja-esplácnica) del patrón P1 (Hiperactividad simpática generalizada)?",
+          "opciones": {
+            "A": "No hay diferencia, son el mismo patrón",
+            "B": "P5 tiene FC más baja que P1",
+            "C": "P5 incluye como criterio adicional una recuperación ortostática mayor a 3 minutos, indicando disfunción barorrefleja-esplácnica",
+            "D": "P5 tiene RMSSD más alto que P1"
+          },
+          "respuesta_correcta": "C",
+          "explicacion": "P5 comparte criterios con P1 (RMSSD<20, LF/HF>2, FC>85) pero añade un criterio distintivo: recuperación ortostática >3 min, reflejando que la hipertonía simpática involucra específicamente al eje barorreflejo-esplácnico.",
+          "nivel": "medio",
+          "concepto_evaluado": "Diferenciación entre patrones P1 y P5"
+        },
+        {
+          "id": "M3T05",
+          "pregunta": "Un paciente muestra: FC 64 lpm, LF/HF 0.7, RMSSD 28 ms. No hay síntomas de bradicardia sintomática. ¿Qué patrón es más probable?",
+          "opciones": {
+            "A": "P1 - Hiperactividad simpática",
+            "B": "P4 - Hipervagal compensador",
+            "C": "P9 - Simpático hipoactivo",
+            "D": "P10 - Fatiga barorrefleja"
+          },
+          "respuesta_correcta": "C",
+          "explicacion": "P9 (Simpático hipoactivo) se define por FC 60-70 lpm y LF/HF<1. El paciente tiene FC 64 y LF/HF 0.7. No cumple P4 porque RMSSD no supera 30 y FC no es <60. El predominio parasimpático relativo se debe a hipoactividad simpática, no a hipertonía vagal.",
+          "nivel": "medio",
+          "concepto_evaluado": "Identificación del patrón P9"
+        },
+        {
+          "id": "M3T06",
+          "pregunta": "¿Qué define al patrón P-CRONO (Cronodisrupción circadiana) y cómo se detecta?",
+          "opciones": {
+            "A": "Se detecta con un registro de 5 minutos en reposo",
+            "B": "Se define por inversión del patrón LF/HF día-noche: predominio simpático nocturno y parasimpático diurno, requiere registro de 24 horas",
+            "C": "Se define por FC variable durante el día",
+            "D": "Solo se presenta en trabajadores nocturnos"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "P-CRONO se identifica cuando el ratio LF/HF está invertido respecto al ritmo circadiano normal: el simpático predomina de noche (cuando debería bajar) y el parasimpático de día. Requiere monitorización de 24h para su detección.",
+          "nivel": "medio",
+          "concepto_evaluado": "Patrón P-CRONO y su detección"
+        },
+        {
+          "id": "M3T07",
+          "pregunta": "Un paciente presenta: RMSSD 12 ms, SDNN 26 ms, FC 74 lpm. ¿Qué patrón encaja mejor?",
+          "opciones": {
+            "A": "P1 - Hiperactividad simpática generalizada",
+            "B": "P14 - Rigidez autonómica global",
+            "C": "P4 - Hipervagal compensador",
+            "D": "P9 - Simpático hipoactivo"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "P14 (Rigidez autonómica global) se define por RMSSD<15 (cumple: 12), SDNN<30 (cumple: 26) y FC 65-85 (cumple: 74). La FC no es taquicárdica (descarta P1) pero la variabilidad está severamente reducida en todos los dominios.",
+          "nivel": "medio",
+          "concepto_evaluado": "Identificación del patrón P14"
+        },
+        {
+          "id": "M3T08",
+          "pregunta": "¿Qué caracteriza al patrón P-GAIN (Ganancia aumentada hipersensible interoceptivo)?",
+          "opciones": {
+            "A": "Hipertonía vagal con bradicardia",
+            "B": "RMSSD<25 ms y FC>75 lpm, con hipersensibilidad a señales interoceptivas y reactividad autonómica exagerada ante estímulos internos",
+            "C": "Equilibrio autonómico perfecto con alta variabilidad",
+            "D": "Solo se presenta en deportistas sobreentrenados"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "P-GAIN se define por RMSSD<25 y FC>75, combinado con hipersensibilidad interoceptiva. Estos pacientes tienen una 'ganancia aumentada' de percepción de señales corporales internas, amplificando síntomas somáticos con base autonómica.",
+          "nivel": "medio",
+          "concepto_evaluado": "Patrón P-GAIN y su clínica"
+        },
+        {
+          "id": "M3T09",
+          "pregunta": "Un paciente muestra datos fluctuantes en registros sucesivos: un día predominio simpático (LF/HF 3.1, FC 88), al siguiente predominio vagal (LF/HF 0.8, FC 58), sin patrón estable. ¿Qué patrón sugiere?",
+          "opciones": {
+            "A": "P1 - Hiperactividad simpática",
+            "B": "P4 - Hipervagal compensador",
+            "C": "P-MIX - Mixto disautonómico inestable",
+            "D": "Error de medición"
+          },
+          "respuesta_correcta": "C",
+          "explicacion": "P-MIX (Mixto disautonómico inestable) se caracteriza por la inestabilidad autonómica con alternancia entre estados simpáticos y parasimpáticos sin patrón predecible. La ausencia de un perfil reproducible es su sello diagnóstico.",
+          "nivel": "medio",
+          "concepto_evaluado": "Identificación del patrón P-MIX"
+        },
+        {
+          "id": "M3T10",
+          "pregunta": "Un paciente presenta: RMSSD 18 ms, SDNN 36 ms, LF/HF 2.5, FC 88 lpm y recuperación ortostática de 4.5 minutos. ¿P1 o P5? Justifica la diferenciación.",
+          "opciones": {
+            "A": "P1, porque la recuperación ortostática no es criterio relevante",
+            "B": "P5, porque cumple todos los criterios de P1 más la recuperación ortostática >3 min que indica disfunción barorrefleja-esplácnica específica",
+            "C": "P14, porque SDNN está reducido",
+            "D": "P-MIX, porque hay valores mixtos"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "Cumple P1 (RMSSD<20, SDNN<40, LF/HF>2, FC>85) pero la recuperación ortostática de 4.5 min (>3 min) lo reclasifica como P5, indicando que la hipertonía simpática tiene un componente barorreflejo-esplácnico específico que dificulta la estabilización postural.",
+          "nivel": "dificil",
+          "concepto_evaluado": "Algoritmo de diferenciación P1 vs P5"
+        },
+        {
+          "id": "M3T11",
+          "pregunta": "Un paciente tiene: FC 72 lpm, RMSSD 19 ms, SDNN 42 ms, LF/HF 1.8, recuperación ortostática normal. No encaja completamente en ningún patrón individual. ¿Cómo procedes en el algoritmo diagnóstico?",
+          "opciones": {
+            "A": "Se descarta cualquier disautonomía",
+            "B": "Se fuerza la clasificación en el patrón más cercano",
+            "C": "Se evalúa como posible P-MIX o patrón de transición, se repite la medición en 48-72 horas y se complementa con registro circadiano de 24h para descartar P-CRONO",
+            "D": "Se clasifica automáticamente como P10"
+          },
+          "respuesta_correcta": "C",
+          "explicacion": "Cuando los valores no encajan claramente en un patrón, el algoritmo contempla P-MIX o estados de transición. Se requiere repetir mediciones para evaluar estabilidad del perfil y un registro de 24h puede revelar cronodisrupción oculta.",
+          "nivel": "dificil",
+          "concepto_evaluado": "Manejo de casos límite en el algoritmo diagnóstico"
+        },
+        {
+          "id": "M3T12",
+          "pregunta": "Un paciente con ansiedad crónica y síndrome de intestino irritable presenta: RMSSD 22 ms, FC 79 lpm, LF/HF 1.6, con episodios de palpitaciones intensas ante estímulos viscerales mínimos. Los síntomas son desproporcionados respecto a los valores de HRV. ¿Qué patrón sospechas y por qué?",
+          "opciones": {
+            "A": "P1 - por la taquicardia",
+            "B": "P-GAIN - porque RMSSD<25, FC>75 y la reactividad exagerada ante estímulos interoceptivos sugiere ganancia aumentada del procesamiento visceral",
+            "C": "P14 - por la rigidez autonómica",
+            "D": "P4 - por el componente vagal"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "Cumple criterios numéricos de P-GAIN (RMSSD<25: cumple con 22; FC>75: cumple con 79). La clave es la desproporción entre valores de HRV moderadamente alterados y síntomas severos, indicando una ganancia aumentada del procesamiento interoceptivo visceral.",
+          "nivel": "dificil",
+          "concepto_evaluado": "Diagnóstico clínico-numérico de P-GAIN"
+        }
+      ]
+    },
+    "M4": {
+      "nombre": "Protocolos Clínicos y Seguimiento",
+      "preguntas": [
+        {
+          "id": "M4T01",
+          "pregunta": "¿Cuál es la herramienta más utilizada para medir HRV en la práctica clínica ambulatoria?",
+          "opciones": {
+            "A": "Electroencefalograma (EEG)",
+            "B": "Monitor de frecuencia cardíaca con sensor óptico o banda torácica con registro de intervalos R-R",
+            "C": "Tensiómetro digital de muñeca",
+            "D": "Pulsioxímetro convencional"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "La HRV requiere registro preciso de intervalos R-R. Se mide con bandas torácicas (Polar H10, Garmin HRM-Pro) o sensores ópticos validados, conectados a software de análisis como Kubios, EliteHRV o HRV4Training.",
+          "nivel": "facil",
+          "concepto_evaluado": "Instrumentación para medición de HRV"
+        },
+        {
+          "id": "M4T02",
+          "pregunta": "¿Cuánto tiempo mínimo de registro se recomienda para un análisis de HRV en dominio temporal con RMSSD fiable?",
+          "opciones": {
+            "A": "30 segundos",
+            "B": "5 minutos en reposo controlado",
+            "C": "1 hora",
+            "D": "24 horas obligatoriamente"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "El estándar de la European Society of Cardiology y la Task Force recomienda un mínimo de 5 minutos de registro en reposo para análisis temporal a corto plazo. Registros más cortos pueden generar valores poco fiables.",
+          "nivel": "facil",
+          "concepto_evaluado": "Protocolo de medición de HRV"
+        },
+        {
+          "id": "M4T03",
+          "pregunta": "¿Qué intervención no farmacológica tiene mayor evidencia para aumentar el tono vagal y mejorar RMSSD?",
+          "opciones": {
+            "A": "Ejercicios isométricos de alta intensidad",
+            "B": "Respiración lenta diafragmática a 6 respiraciones por minuto (frecuencia de resonancia)",
+            "C": "Exposición a temperaturas extremas",
+            "D": "Ayuno intermitente"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "La respiración a frecuencia de resonancia (aprox. 6 rpm / 0.1 Hz) maximiza la arritmia sinusal respiratoria y potencia el tono vagal. Tiene la mayor evidencia como intervención para aumentar RMSSD y mejorar la regulación autonómica.",
+          "nivel": "facil",
+          "concepto_evaluado": "Intervenciones para mejorar tono vagal"
+        },
+        {
+          "id": "M4T04",
+          "pregunta": "En un paciente con patrón P1 (Hiperactividad simpática generalizada), ¿cuál sería la primera línea de intervención fisioterapéutica?",
+          "opciones": {
+            "A": "Ejercicio de alta intensidad para 'quemar adrenalina'",
+            "B": "Técnicas de activación vagal: respiración diafragmática lenta, terapia manual suave cérvico-torácica, y biofeedback de HRV con objetivo de aumentar RMSSD",
+            "C": "Estimulación eléctrica simpática",
+            "D": "Reposo absoluto en cama durante 72 horas"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "En P1 (hiperactividad simpática), el objetivo terapéutico es activar el vago para restaurar el equilibrio. La respiración lenta, la terapia manual suave en zona cérvico-torácica (territorio vagal) y el biofeedback de HRV son las herramientas de primera línea.",
+          "nivel": "medio",
+          "concepto_evaluado": "Protocolo terapéutico para P1"
+        },
+        {
+          "id": "M4T05",
+          "pregunta": "¿Qué condiciones ambientales deben controlarse durante una medición de HRV para garantizar su validez?",
+          "opciones": {
+            "A": "Solo importa que el paciente esté sentado",
+            "B": "Temperatura ambiente estable, ambiente silencioso, ayuno de cafeína 2h previas, sin ejercicio intenso 24h antes, posición estandarizada (supino o sedente) y respiración espontánea",
+            "C": "Solo importa que sea por la mañana",
+            "D": "No hay condiciones especiales necesarias"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "La HRV es sensible a múltiples factores: temperatura, ruido, cafeína, ejercicio previo, posición corporal y estado emocional. Un protocolo estandarizado controla estas variables para garantizar mediciones reproducibles y comparables.",
+          "nivel": "medio",
+          "concepto_evaluado": "Estandarización del protocolo de medición"
+        },
+        {
+          "id": "M4T06",
+          "pregunta": "¿Con qué frecuencia se recomienda reevaluar la HRV en un paciente en tratamiento activo de disautonomía?",
+          "opciones": {
+            "A": "Una sola vez al inicio del tratamiento",
+            "B": "Cada 2-4 semanas durante la fase activa, con registro diario breve de seguimiento si el paciente tiene dispositivo propio",
+            "C": "Solo al final del tratamiento",
+            "D": "Cada 6 meses"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "La reevaluación cada 2-4 semanas permite ajustar el tratamiento según la respuesta autonómica. Un registro diario breve (1-5 min matutino) con dispositivo propio proporciona tendencias útiles entre consultas.",
+          "nivel": "medio",
+          "concepto_evaluado": "Frecuencia de seguimiento con HRV"
+        },
+        {
+          "id": "M4T07",
+          "pregunta": "¿Qué enfoque terapéutico es más apropiado para un paciente con patrón P14 (Rigidez autonómica global)?",
+          "opciones": {
+            "A": "Estimulación simpática intensa para aumentar la variabilidad",
+            "B": "Programa progresivo de reactivación autonómica: ejercicio aeróbico suave progresivo, respiración a frecuencia de resonancia, higiene del sueño y reducción de estresores, buscando aumentar tanto RMSSD como SDNN",
+            "C": "Solo medicación betabloqueante",
+            "D": "Inmovilización para reducir el estrés físico"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "En P14 (rigidez autonómica), ambas ramas están deprimidas. Se requiere un abordaje integral progresivo que reactive la flexibilidad autonómica: ejercicio suave que estimule ambas ramas, respiración de resonancia para el vago, y manejo del estrés global.",
+          "nivel": "medio",
+          "concepto_evaluado": "Protocolo terapéutico para P14"
+        },
+        {
+          "id": "M4T08",
+          "pregunta": "¿Cuándo se considera que un paciente con P1 ha respondido favorablemente al tratamiento?",
+          "opciones": {
+            "A": "Cuando desaparecen los síntomas subjetivos, independientemente de la HRV",
+            "B": "Cuando RMSSD aumenta por encima de 25 ms, LF/HF desciende por debajo de 2, FC media baja de 80 lpm y el paciente reporta mejoría clínica",
+            "C": "Cuando la FC baja de 60 lpm",
+            "D": "Cuando el SDNN supera 200 ms"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "La respuesta favorable en P1 combina mejoría objetiva (RMSSD>25, LF/HF<2, FC<80) con mejoría subjetiva. No basta con cambios numéricos sin correlación clínica ni con mejoría subjetiva sin normalización de métricas.",
+          "nivel": "medio",
+          "concepto_evaluado": "Criterios de respuesta al tratamiento"
+        },
+        {
+          "id": "M4T09",
+          "pregunta": "Un paciente con P-CRONO (Cronodisrupción circadiana) trabaja en turnos rotativos. ¿Qué estrategia terapéutica priorizas?",
+          "opciones": {
+            "A": "Solo tratamiento farmacológico con melatonina",
+            "B": "Protocolo de higiene circadiana: exposición a luz brillante al inicio del turno, uso de gafas bloqueadoras de luz azul antes de dormir, horarios fijos de comidas, melatonina cronobiótica y registro de HRV 24h para monitorizar la restauración del patrón LF/HF día-noche",
+            "C": "Ejercicio intenso nocturno para cansar al paciente",
+            "D": "Cambio inmediato de trabajo como única opción"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "P-CRONO requiere restaurar el ritmo circadiano con un enfoque multimodal: cronobiología de la luz, horarios de alimentación regulares, melatonina como cronobiótico y monitorización del patrón LF/HF de 24h para verificar la restauración del ritmo normal.",
+          "nivel": "medio",
+          "concepto_evaluado": "Protocolo terapéutico para P-CRONO"
+        },
+        {
+          "id": "M4T10",
+          "pregunta": "Un paciente con P-GAIN presenta: RMSSD 21 ms, FC 82 lpm, ansiedad somática intensa y reactividad exagerada. El tratamiento respiratorio convencional aumenta su ansiedad. ¿Qué ajuste terapéutico realizas?",
+          "opciones": {
+            "A": "Abandonar cualquier intervención respiratoria",
+            "B": "Aumentar la frecuencia respiratoria para distraer al paciente",
+            "C": "Introducir respiración guiada progresiva ultra-suave (empezando a frecuencia natural, bajando 0.5 rpm por sesión), combinada con educación interoceptiva para reducir la hipervigilancia corporal y técnicas de terapia manual de contacto mínimo",
+            "D": "Derivar directamente a psiquiatría sin intervención fisioterapéutica"
+          },
+          "respuesta_correcta": "C",
+          "explicacion": "En P-GAIN, la ganancia interoceptiva amplifica la percepción de cambios fisiológicos. La respiración rápida empeora la hipervigilancia. Se requiere una aproximación ultra-gradual que reduzca la sensibilidad interoceptiva progresivamente.",
+          "nivel": "dificil",
+          "concepto_evaluado": "Adaptación terapéutica para P-GAIN"
+        },
+        {
+          "id": "M4T11",
+          "pregunta": "Luis, como fisioterapeuta, recibe un paciente con valores: RMSSD 13 ms, SDNN 27 ms, FC 76 lpm, LF/HF variable entre 1.2 y 3.8 en registros sucesivos, e inversión del patrón LF/HF nocturno. ¿Qué combinación de patrones identificas y cómo priorizas el tratamiento?",
+          "opciones": {
+            "A": "Solo P14. Tratamiento estándar de rigidez autonómica",
+            "B": "P14 + P-CRONO + componente P-MIX. Priorizar la restauración circadiana (P-CRONO) primero, porque el ritmo alterado impide la recuperación nocturna necesaria para resolver la rigidez (P14), y después estabilizar la variabilidad (P-MIX)",
+            "C": "P1. Solo tratar la hiperactividad simpática",
+            "D": "P4. Tratar el exceso vagal"
+          },
+          "respuesta_correcta": "B",
+          "explicacion": "Este caso combina P14 (RMSSD<15, SDNN<30, FC 65-85), P-CRONO (inversión LF/HF nocturno) y P-MIX (LF/HF variable). La priorización terapéutica empieza por el ritmo circadiano, ya que sin recuperación nocturna adecuada los demás patrones no se resolverán.",
+          "nivel": "dificil",
+          "concepto_evaluado": "Diagnóstico multipatrón y priorización terapéutica"
+        },
+        {
+          "id": "M4T12",
+          "pregunta": "Después de 8 semanas de tratamiento, un paciente que inició con P1 ahora muestra: RMSSD 32 ms, SDNN 55 ms, LF/HF 1.1, FC 68 lpm, pero reporta fatiga persistente y somnolencia diurna. ¿Cómo interpretas estos datos y qué haces?",
+          "opciones": {
+            "A": "El tratamiento fue exitoso, alta definitiva",
+            "B": "Los números son perfectos, ignorar los síntomas",
+            "C": "Los valores de HRV se normalizaron pero la clínica sugiere posible transición a P4 (hipervagal compensador) o P-CRONO. Se necesita un registro de 24h para evaluar ritmo circadiano y descartar sobrecompensación vagal antes de ajustar el protocolo",
+            "D": "Volver al tratamiento inicial de P1"
+          },
+          "respuesta_correcta": "C",
+          "explicacion": "La mejoría numérica con síntomas nuevos indica posible sobrecompensación vagal (P4 incipiente) o cronodisrupción. Los valores actuales (RMSSD>30, LF/HF<1, FC<70) se acercan a P4. Un registro de 24h aclarará si hay cronodisrupción contribuyendo a la fatiga.",
+          "nivel": "dificil",
+          "concepto_evaluado": "Interpretación dinámica de resultados y transiciones entre patrones"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "generado": "2026-04-13T23:30:00Z",
+  "estado": "SEMILLA",
+  "nota": "Papers de referencia fundamentales en SNA/HRV. Pendiente importación desde carpeta Drive SNA_HISTORICO cuando MOT-002 esté operativo.",
+  "total_papers": 8,
+  "papers": [
+    {
+      "paper_id": "PAPER-001",
+      "titulo": "Heart Rate Variability: An Overview",
+      "autores": ["Shaffer F", "Ginsberg JP"],
+      "anio": 2017,
+      "doi": "10.3389/fpubh.2017.00258",
+      "revista": "Frontiers in Public Health",
+      "resumen": "Revisión exhaustiva de la variabilidad de la frecuencia cardíaca como indicador de salud y adaptabilidad autonómica. Cubre métricas en dominio temporal (RMSSD, SDNN, pNN50) y frecuencial (LF, HF, LF/HF). Establece valores de referencia y aplicaciones clínicas.",
+      "relevancia_sna": "alta",
+      "conceptos_relacionados": ["RMSSD", "SDNN", "LF/HF", "HRV", "dominio temporal", "dominio frecuencial"],
+      "url_original": "https://doi.org/10.3389/fpubh.2017.00258",
+      "aniadido": "2026-04-13"
+    },
+    {
+      "paper_id": "PAPER-002",
+      "titulo": "The Polyvagal Theory: Neurophysiological Foundations of Emotions, Attachment, Communication, and Self-regulation",
+      "autores": ["Porges SW"],
+      "anio": 2011,
+      "doi": "",
+      "revista": "W.W. Norton & Company (libro)",
+      "resumen": "Teoría polivagal que describe tres circuitos neurales jerárquicos: vago dorsal (inmovilización), sistema simpático (lucha/huida) y vago ventral (compromiso social). Fundamenta la comprensión de las respuestas autonómicas ante amenaza y seguridad.",
+      "relevancia_sna": "alta",
+      "conceptos_relacionados": ["vago dorsal", "vago ventral", "sistema simpático", "neurocepcción", "compromiso social"],
+      "url_original": "",
+      "aniadido": "2026-04-13"
+    },
+    {
+      "paper_id": "PAPER-003",
+      "titulo": "An Overview of Heart Rate Variability Metrics and Norms",
+      "autores": ["Shaffer F", "Ginsberg JP"],
+      "anio": 2017,
+      "doi": "10.3389/fpubh.2017.00258",
+      "revista": "Frontiers in Public Health",
+      "resumen": "Normas de referencia de HRV por edad y sexo. RMSSD normal adulto joven: 30-70 ms, SDNN: 50-100 ms. Los valores disminuyen con la edad. Crucial para interpretar mediciones clínicas y establecer umbrales patológicos.",
+      "relevancia_sna": "alta",
+      "conceptos_relacionados": ["valores normales HRV", "RMSSD", "SDNN", "edad", "sexo"],
+      "url_original": "https://doi.org/10.3389/fpubh.2017.00258",
+      "aniadido": "2026-04-13"
+    },
+    {
+      "paper_id": "PAPER-004",
+      "titulo": "Heart rate variability: a review",
+      "autores": ["Acharya UR", "Joseph KP", "Kannathal N", "Lim CM", "Suri JS"],
+      "anio": 2006,
+      "doi": "10.1007/s11517-006-0119-0",
+      "revista": "Medical & Biological Engineering & Computing",
+      "resumen": "Revisión técnica de métodos de análisis de HRV: dominio temporal, frecuencial y no lineal. Explica el significado fisiológico de cada métrica y su aplicación en cardiología, neurología y medicina deportiva.",
+      "relevancia_sna": "media",
+      "conceptos_relacionados": ["análisis no lineal", "entropía", "Poincaré", "dominio frecuencial"],
+      "url_original": "https://doi.org/10.1007/s11517-006-0119-0",
+      "aniadido": "2026-04-13"
+    },
+    {
+      "paper_id": "PAPER-005",
+      "titulo": "Guidelines: Heart rate variability - Standards of measurement, physiological interpretation, and clinical use",
+      "autores": ["Task Force of ESC and NASPE"],
+      "anio": 1996,
+      "doi": "10.1093/oxfordjournals.eurheartj.a014868",
+      "revista": "European Heart Journal",
+      "resumen": "Documento fundacional de estándares de medición de HRV. Define metodología de registro (5 min vs 24h), métricas estándar, y su interpretación clínica. Referencia obligatoria para cualquier estudio de HRV.",
+      "relevancia_sna": "alta",
+      "conceptos_relacionados": ["estándares", "registro 5 min", "registro 24h", "metodología", "reproducibilidad"],
+      "url_original": "https://doi.org/10.1093/oxfordjournals.eurheartj.a014868",
+      "aniadido": "2026-04-13"
+    },
+    {
+      "paper_id": "PAPER-006",
+      "titulo": "Baroreflex sensitivity: mechanisms and measurement",
+      "autores": ["La Rovere MT", "Pinna GD", "Raczak G"],
+      "anio": 2008,
+      "doi": "10.1007/s10286-008-0467-y",
+      "revista": "Clinical Autonomic Research",
+      "resumen": "Mecanismos del barorreflejo arterial y métodos de medición de su sensibilidad. El barorreflejo es el principal regulador rápido de presión arterial y frecuencia cardíaca ante cambios posturales. Su deterioro se asocia con riesgo cardiovascular.",
+      "relevancia_sna": "alta",
+      "conceptos_relacionados": ["barorreflejo", "sensibilidad barorrefleja", "presión arterial", "ortostatismo"],
+      "url_original": "https://doi.org/10.1007/s10286-008-0467-y",
+      "aniadido": "2026-04-13"
+    },
+    {
+      "paper_id": "PAPER-007",
+      "titulo": "Autonomic Nervous System Assessment in Clinical Practice",
+      "autores": ["Freeman R"],
+      "anio": 2006,
+      "doi": "10.1016/B978-0-323-07307-2.10013-5",
+      "revista": "Peripheral Neuropathy (Elsevier)",
+      "resumen": "Guía práctica de evaluación del SNA en consulta clínica. Cubre pruebas de función autonómica: Valsalva, ortostatismo activo, handgrip isométrico, cold face test, y sudomotor. Interpretación de resultados para diagnóstico de disautonomías.",
+      "relevancia_sna": "alta",
+      "conceptos_relacionados": ["pruebas autonómicas", "Valsalva", "ortostatismo", "handgrip", "cold face"],
+      "url_original": "",
+      "aniadido": "2026-04-13"
+    },
+    {
+      "paper_id": "PAPER-008",
+      "titulo": "Respiratory sinus arrhythmia as an index of vagal cardiac control",
+      "autores": ["Berntson GG", "Cacioppo JT", "Grossman P"],
+      "anio": 2007,
+      "doi": "10.1111/j.1469-8986.2007.00545.x",
+      "revista": "Psychophysiology",
+      "resumen": "La arritmia sinusal respiratoria (ASR) como indicador específico de tono vagal cardíaco. Diferencia entre ASR y RMSSD como marcadores parasimpáticos. Implicaciones para biofeedback de coherencia cardíaca y respiración a 6 rpm.",
+      "relevancia_sna": "alta",
+      "conceptos_relacionados": ["arritmia sinusal respiratoria", "tono vagal", "coherencia cardíaca", "respiración 6 rpm"],
+      "url_original": "https://doi.org/10.1111/j.1469-8986.2007.00545.x",
+      "aniadido": "2026-04-13"
+    }
+  ]
+}

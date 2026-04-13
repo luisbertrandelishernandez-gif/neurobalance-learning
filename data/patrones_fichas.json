@@ -1,0 +1,300 @@
+{
+  "schema_version": "1.0",
+  "generado": "2026-04-13T23:30:00Z",
+  "total_fichas": 9,
+  "fichas": [
+    {
+      "id": "P1",
+      "nombre": "Hiperactividad simpatica generalizada",
+      "color": "rojo",
+      "emoji": "\ud83d\udd34",
+      "perfil": "Simpatico dominante",
+      "criterios_numericos_clave": [
+        { "metrica": "RMSSD", "condicion": "< 20 ms" },
+        { "metrica": "SDNN", "condicion": "< 40 ms" },
+        { "metrica": "LF/HF", "condicion": "> 2.0" },
+        { "metrica": "FC media", "condicion": "> 85 lpm" }
+      ],
+      "sintomas_tipicos": [
+        "Taquicardia basal",
+        "Hiperactivacion simpatica sostenida",
+        "Baja variabilidad cardiaca",
+        "Deficit vagal"
+      ],
+      "prueba_determinante": "Handgrip isometrico: deltaFC > 25%, PA sube > 15 mmHg",
+      "tratamiento_principal": [
+        "Respiracion 0.1 Hz",
+        "Vocalizacion",
+        "Movilizacion cervicotoracica"
+      ],
+      "bloque_terapeutico": "BT2",
+      "diagnostico_diferencial": "Se confunde con P5 porque ambos tienen RMSSD < 20 ms, LF/HF > 2.0 y FC > 85 lpm. P1 muestra respuesta simpatica exagerada aguda (deltaFC > 25% en handgrip), mientras que P5 se distingue por recuperacion lenta > 3 min tras el estimulo.",
+      "indicadores_mejoria": [
+        "RMSSD post > 25 ms",
+        "LF/HF tiende a 1-1.5",
+        "FC basal < 80 lpm",
+        "Recuperacion < 120 s"
+      ]
+    },
+    {
+      "id": "P4",
+      "nombre": "Hipervagal compensador",
+      "color": "azul",
+      "emoji": "\ud83d\udd35",
+      "perfil": "Parasimpatico dominante",
+      "criterios_numericos_clave": [
+        { "metrica": "RMSSD", "condicion": "> 30 ms" },
+        { "metrica": "LF/HF", "condicion": "< 1.0" },
+        { "metrica": "FC media", "condicion": "< 60 lpm" }
+      ],
+      "sintomas_tipicos": [
+        "Bradicardia basal",
+        "Predominio vagal inhibitorio",
+        "Episodios presincopales",
+        "Baja respuesta simpatica al esfuerzo"
+      ],
+      "prueba_determinante": "Cold Face Test: bradicardia > 20%",
+      "tratamiento_principal": [
+        "Activacion simpatica leve",
+        "Handgrip",
+        "Ortostatismo graduado"
+      ],
+      "bloque_terapeutico": "BT4",
+      "diagnostico_diferencial": "Se confunde con P9 porque ambos tienen LF/HF < 1.0 y FC baja. P4 muestra bradicardia marcada (FC < 60) con respuesta vagal exagerada en Cold Face (> 20%), mientras que P9 tiene FC 60-70 lpm y respuesta ortostatica hipotensiva por deficit simpatico.",
+      "indicadores_mejoria": [
+        "FC basal 65-75 lpm",
+        "LF/HF > 1.0",
+        "Respuesta handgrip > 10%",
+        "Sin episodios presincopales"
+      ]
+    },
+    {
+      "id": "P5",
+      "nombre": "Hipertonia simpatica sostenida barorrefleja-esplacnica",
+      "color": "rojo",
+      "emoji": "\ud83d\udd34",
+      "perfil": "Simpatico dominante (con componente barorreflejo)",
+      "criterios_numericos_clave": [
+        { "metrica": "RMSSD", "condicion": "< 20 ms" },
+        { "metrica": "LF/HF", "condicion": "> 2.0" },
+        { "metrica": "FC media", "condicion": "> 85 lpm" }
+      ],
+      "sintomas_tipicos": [
+        "Hipertonia simpatica persistente",
+        "Recuperacion lenta post-esfuerzo",
+        "Disfuncion barorrefleja",
+        "Respuesta ortostatica exagerada"
+      ],
+      "prueba_determinante": "Handgrip: recuperacion > 3 min tras estimulo",
+      "tratamiento_principal": [
+        "Respiracion lenta (restaurar sensibilidad barorrefleja)",
+        "Ejercicio graduado",
+        "Combinacion Bloque 2 + Bloque 5"
+      ],
+      "bloque_terapeutico": "BT2",
+      "diagnostico_diferencial": "Se confunde con P1 porque ambos comparten RMSSD < 20 ms y LF/HF > 2.0. La clave es la recuperacion: P5 tarda > 3 min en recuperarse tras handgrip (componente barorreflejo), mientras que P1 recupera mas rapido pero con deltaFC > 25%.",
+      "indicadores_mejoria": [
+        "Recuperacion < 120 s",
+        "SDNN > 30 ms",
+        "FC basal < 85 lpm",
+        "LF/HF < 2.0"
+      ]
+    },
+    {
+      "id": "P9",
+      "nombre": "Simpatico hipoactivo",
+      "color": "verde",
+      "emoji": "\ud83d\udfe2",
+      "perfil": "Simpatico hipoactivo",
+      "criterios_numericos_clave": [
+        { "metrica": "FC media", "condicion": "60-70 lpm" },
+        { "metrica": "LF/HF", "condicion": "< 1.0" },
+        { "metrica": "deltaFC ortostatico", "condicion": "< 10 lpm" },
+        { "metrica": "deltaPA ortostatica", "condicion": "caida >= 20/10 mmHg" }
+      ],
+      "sintomas_tipicos": [
+        "Hipotension ortostatica",
+        "Intolerancia al ejercicio",
+        "Fatiga con esfuerzos minimos",
+        "Respuesta simpatica insuficiente"
+      ],
+      "prueba_determinante": "Ortostatismo: deltaFC < 10 lpm + PA cae >= 20/10 mmHg",
+      "tratamiento_principal": [
+        "Handgrip",
+        "Ejercicio dosificado",
+        "Contrastes termicos"
+      ],
+      "bloque_terapeutico": "BT3",
+      "diagnostico_diferencial": "Se confunde con P4 porque ambos tienen LF/HF < 1.0. P9 se distingue porque la FC esta en rango 60-70 (no < 60 como P4), la causa es deficit simpatico (no exceso vagal), y el Cold Face muestra bradicardia < 10% (descartando P4 hipervagal).",
+      "indicadores_mejoria": [
+        "deltaFC ortostatico 10-20 lpm",
+        "PA ortostatica sin caida > 10 mmHg",
+        "LF power > 400 ms2",
+        "Tolerancia al ejercicio mejorada"
+      ]
+    },
+    {
+      "id": "P10",
+      "nombre": "Fatiga barorrefleja",
+      "color": "naranja",
+      "emoji": "\ud83d\udfe0",
+      "perfil": "Hipo-vagal con fatiga barorrefleja",
+      "criterios_numericos_clave": [
+        { "metrica": "FC media", "condicion": "70-85 lpm" },
+        { "metrica": "RMSSD", "condicion": "15-25 ms" },
+        { "metrica": "Recuperacion post-prueba", "condicion": "> 180 s" },
+        { "metrica": "deltaFC ortostatico", "condicion": "10-30 lpm" }
+      ],
+      "sintomas_tipicos": [
+        "Fatiga barorrefleja progresiva",
+        "Recuperacion lenta tras esfuerzos repetidos",
+        "Inestabilidad de PA en ortostatismo",
+        "Respuesta autonomica que empeora con repeticion"
+      ],
+      "prueba_determinante": "Ortostatismo: deltaFC 10-30 lpm, PA variable > 3 min de recuperacion",
+      "tratamiento_principal": [
+        "Biofeedback HRV",
+        "Refuerzo vagal progresivo",
+        "Restauracion de resiliencia barorrefleja"
+      ],
+      "bloque_terapeutico": "BT5",
+      "diagnostico_diferencial": "Se confunde con P5 porque ambos implican disfuncion barorrefleja y recuperacion lenta. P10 tiene RMSSD en rango intermedio (15-25 ms) y FC moderada (70-85), mientras que P5 muestra RMSSD < 20 ms con clara dominancia simpatica (LF/HF > 2.0).",
+      "indicadores_mejoria": [
+        "Recuperacion < 120 s",
+        "RMSSD > 25 ms",
+        "Estabilidad PA en ortostatismo",
+        "deltaRMSSD post-prueba > 15%"
+      ]
+    },
+    {
+      "id": "P14",
+      "nombre": "Rigidez autonomica global",
+      "color": "negro",
+      "emoji": "\u26ab",
+      "perfil": "Baja adaptabilidad (rigido)",
+      "criterios_numericos_clave": [
+        { "metrica": "RMSSD", "condicion": "< 15 ms" },
+        { "metrica": "SDNN", "condicion": "< 30 ms" },
+        { "metrica": "FC media", "condicion": "65-85 lpm" },
+        { "metrica": "deltaFC ortostatico", "condicion": "< 10 lpm" },
+        { "metrica": "deltaPA ortostatica", "condicion": "< 5 mmHg" }
+      ],
+      "sintomas_tipicos": [
+        "Ausencia de respuesta autonomica a estimulos",
+        "Rigidez en variabilidad cardiaca",
+        "Frecuencia respiratoria fija",
+        "Pobre adaptacion postural"
+      ],
+      "prueba_determinante": "Ortostatismo: deltaFC < 10 lpm, deltaPA < 5 mmHg (ausencia de respuesta)",
+      "tratamiento_principal": [
+        "Variabilidad dosificada",
+        "Balanceo ritmico",
+        "Cambios posturales lentos"
+      ],
+      "bloque_terapeutico": "BT6",
+      "diagnostico_diferencial": "Se confunde con P1 o P9 porque comparte metricas bajas. P14 se distingue porque NO hay dominancia de ninguna rama: ni simpatica ni parasimpatica. Handgrip < 5% y Cold Face < 5% confirman que AMBAS ramas estan deprimidas, no solo una.",
+      "indicadores_mejoria": [
+        "SDNN > 30 ms",
+        "RMSSD > 20 ms",
+        "deltaFC ortostatico > 10 lpm",
+        "FR variable (no fija 12 rpm)"
+      ]
+    },
+    {
+      "id": "P-CRONO",
+      "nombre": "Cronodisrupcion circadiana",
+      "color": "morado",
+      "emoji": "\ud83d\udfe3",
+      "perfil": "Cronodisrupcion",
+      "criterios_numericos_clave": [
+        { "metrica": "LF/HF nocturno", "condicion": "> LF/HF diurno (invertido)" },
+        { "metrica": "LF/HF ratio", "condicion": "> 1.5" },
+        { "metrica": "Latencia de sueno", "condicion": "> 20 min" }
+      ],
+      "sintomas_tipicos": [
+        "Insomnio de mantenimiento",
+        "Fatiga diurna",
+        "Cortisol invertido",
+        "Inversion del gradiente dia-noche"
+      ],
+      "prueba_determinante": "Inversion del gradiente LF/HF dia-noche (LF/HF nocturno > diurno)",
+      "tratamiento_principal": [
+        "Anclaje luminico matinal",
+        "Horarios estrictos de comida",
+        "Higiene luminica nocturna"
+      ],
+      "bloque_terapeutico": "BT8",
+      "diagnostico_diferencial": "Se confunde con P1 porque ambos pueden tener LF/HF elevado. P-CRONO se distingue porque la alteracion es temporal (dia vs noche invertidos), no tonica. El LF/HF elevado es nocturno, mientras que en P1 es constante durante todo el dia.",
+      "indicadores_mejoria": [
+        "LF/HF diurno > nocturno",
+        "Latencia de sueno < 20 min",
+        "Despertares < 2 por noche",
+        "Fatiga diurna reducida"
+      ]
+    },
+    {
+      "id": "P-GAIN",
+      "nombre": "Ganancia aumentada (hipersensible interoceptivo)",
+      "color": "amarillo",
+      "emoji": "\ud83d\udfe1",
+      "perfil": "Ganancia aumentada (hipersensible/predictivo)",
+      "criterios_numericos_clave": [
+        { "metrica": "RMSSD", "condicion": "< 25 ms" },
+        { "metrica": "FC media", "condicion": "> 75 lpm" },
+        { "metrica": "Coherencia cardiaca", "condicion": "baja o ausente en 0.1 Hz" }
+      ],
+      "sintomas_tipicos": [
+        "Hipervigilancia interoceptiva",
+        "Ansiedad anticipatoria",
+        "Somatizacion (solapamiento con fibromialgia/SII)",
+        "Variabilidad exagerada o incoherente en 0.1 Hz"
+      ],
+      "prueba_determinante": "Respiracion 0.1 Hz: variabilidad exagerada o ausencia de coherencia",
+      "tratamiento_principal": [
+        "Focusing",
+        "EMDR dosificado",
+        "Ritmo externo predecible"
+      ],
+      "bloque_terapeutico": "BT7",
+      "diagnostico_diferencial": "Se confunde con P1 porque ambos pueden tener RMSSD bajo y FC elevada. P-GAIN se distingue por la respuesta anomala a respiracion 0.1 Hz (incoherencia o variabilidad exagerada) y por la presencia de hipervigilancia interoceptiva y ansiedad anticipatoria.",
+      "indicadores_mejoria": [
+        "RMSSD > 25 ms",
+        "Coherencia cardiaca mejorada",
+        "Reduccion de sintomas somaticos",
+        "Ansiedad anticipatoria reducida"
+      ]
+    },
+    {
+      "id": "P-MIX",
+      "nombre": "Mixto disautonomico inestable",
+      "color": "gris",
+      "emoji": "\u26aa",
+      "perfil": "Mixto/disautonomico inestable",
+      "criterios_numericos_clave": [
+        { "metrica": "HRV global", "condicion": "sin patron estable (alternante)" },
+        { "metrica": "FC", "condicion": "alterna taquicardia y bradicardia" },
+        { "metrica": "LF/HF", "condicion": "saltos entre dominios sin consistencia" }
+      ],
+      "sintomas_tipicos": [
+        "Alternancia de taquicardia y bradicardia",
+        "Episodios paradojicos",
+        "Variabilidad extrema entre mediciones",
+        "Inestabilidad autonomica global"
+      ],
+      "prueba_determinante": "Alternancia de patrones en multiples pruebas (taquicardia seguida de bradicardia o viceversa)",
+      "tratamiento_principal": [
+        "Abordaje secuencial por bucle dominante de cada sesion",
+        "Evaluacion patron-a-patron en cada visita",
+        "Focusing y ritmo externo predecible"
+      ],
+      "bloque_terapeutico": "BT7",
+      "diagnostico_diferencial": "Se confunde con cualquier patron individual porque alterna entre ellos. P-MIX se distingue porque NO mantiene un patron estable: en una misma sesion puede mostrar criterios de P1 y luego de P4. La clave es la alternancia y la inconsistencia entre pruebas.",
+      "indicadores_mejoria": [
+        "Reduccion de episodios paradojicos",
+        "Estabilidad progresiva en HRV",
+        "Tendencia a patron unico dominante",
+        "Tolerancia a cambios mejorada"
+      ]
+    }
+  ]
+}

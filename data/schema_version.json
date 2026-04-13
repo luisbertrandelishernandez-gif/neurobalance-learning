@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "app": "APP-003 NeuroBalance SNA Learning",
+  "generado": "2026-04-13",
+  "bloque": "Bloque 13 Ultra",
+  "archivos": {
+    "curso.json": "1.0",
+    "tests_preguntas.json": "1.0",
+    "casos_generados.json": "1.0",
+    "patrones_fichas.json": "1.0",
+    "biblioteca_papers.json": "1.0"
+  }
+}
