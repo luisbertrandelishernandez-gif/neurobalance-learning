@@ -12,6 +12,36 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+  <!-- =========================================================
+       MODAL DISCLAIMER EDUCATIVO (APP-003 B3)
+       Se muestra en primer arranque; se cierra con localStorage flag.
+       ========================================================= -->
+  <div id="disclaimer-overlay" class="disclaimer-overlay" role="dialog" aria-modal="true"
+       aria-labelledby="disclaimer-title" aria-describedby="disclaimer-body">
+    <div class="disclaimer-box">
+      <div class="disclaimer-icon" aria-hidden="true">⚕️</div>
+      <h2 id="disclaimer-title" class="disclaimer-title">Aviso importante</h2>
+      <div id="disclaimer-body" class="disclaimer-body">
+        <p>
+          <strong>Esta app es una herramienta educativa profesional para fisioterapeutas.</strong>
+        </p>
+        <p>
+          No sustituye el juicio clínico del profesional sanitario.
+          No es apta para su uso directo con pacientes sin supervisión cualificada.
+        </p>
+        <p>
+          El contenido tiene finalidad exclusivamente formativa y no constituye
+          diagnóstico ni prescripción terapéutica.
+        </p>
+      </div>
+      <button id="btn-disclaimer-accept" class="btn btn-primary disclaimer-btn"
+              aria-label="He leído y entendido el aviso legal">
+        Entendido
+      </button>
+    </div>
+  </div>
+
   <!-- Skip link accesibilidad -->
   <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
 
@@ -46,7 +76,15 @@
 
   <footer class="app-footer" role="contentinfo">
     <div class="footer-inner">
-      <p class="footer-version">APP-003 NeuroBalance Learning v1.0 — Bloque 13</p>
+      <div class="footer-left">
+        <p class="footer-version">APP-003 NeuroBalance Learning v1.0 — Bloque 13</p>
+        <!-- Enlace legal permanente (B3) -->
+        <button id="btn-legal-info" class="footer-legal-link"
+                aria-label="Ver información legal y aviso educativo"
+                onclick="window.mostrarDisclaimerLegal()">
+          Info legal
+        </button>
+      </div>
       <div class="footer-actions">
         <button id="btn-export" class="btn-small" aria-label="Exportar progreso">Exportar progreso</button>
         <button id="btn-import" class="btn-small" aria-label="Importar progreso">Importar progreso</button>
@@ -72,6 +110,60 @@
           .catch(err => console.warn('SW no registrado:', err));
       });
     }
+  </script>
+
+  <!-- =========================================================
+       Script del disclaimer legal (B3)
+       Gestiona apertura/cierre del modal y persistencia en localStorage.
+       ========================================================= -->
+  <script>
+    (function() {
+      var FLAG_KEY = 'neurobalance_disclaimer_accepted';
+      var overlay  = document.getElementById('disclaimer-overlay');
+      var btnAcept = document.getElementById('btn-disclaimer-accept');
+
+      /**
+       * Cierra el overlay y guarda la aceptación en localStorage.
+       * También restaura el foco al contenido principal.
+       */
+      function aceptarDisclaimer() {
+        localStorage.setItem(FLAG_KEY, '1');
+        overlay.classList.add('disclaimer-hidden');
+        overlay.setAttribute('aria-hidden', 'true');
+        // Devolver foco al contenido para accesibilidad
+        var main = document.getElementById('main-content');
+        if (main) main.focus();
+      }
+
+      /**
+       * Muestra el disclaimer (llamado desde el enlace "Info legal").
+       */
+      window.mostrarDisclaimerLegal = function() {
+        overlay.classList.remove('disclaimer-hidden');
+        overlay.removeAttribute('aria-hidden');
+        // Foco al botón de aceptación
+        setTimeout(function() { btnAcept && btnAcept.focus(); }, 100);
+      };
+
+      // Al cargar: mostrar si no fue aceptado antes
+      if (!localStorage.getItem(FLAG_KEY)) {
+        overlay.classList.remove('disclaimer-hidden');
+        // Foco al botón para usuarios de teclado/lector de pantalla
+        setTimeout(function() { btnAcept && btnAcept.focus(); }, 300);
+      } else {
+        // Ya aceptado: ocultar inmediatamente sin animación
+        overlay.classList.add('disclaimer-hidden');
+        overlay.setAttribute('aria-hidden', 'true');
+      }
+
+      // Listener del botón Entendido
+      btnAcept && btnAcept.addEventListener('click', aceptarDisclaimer);
+
+      // Cerrar con Escape (accesibilidad teclado)
+      overlay && overlay.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') aceptarDisclaimer();
+      });
+    })();
   </script>
 </body>
 </html>

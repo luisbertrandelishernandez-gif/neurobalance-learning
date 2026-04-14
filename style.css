@@ -1005,3 +1005,137 @@ input:focus-visible {
   background: var(--warning-focus);
   border-radius: 50%;
 }
+
+/* ══════════════════════════════════════════════════════
+   DISCLAIMER / MODAL LEGAL (TAREA B3)
+   ══════════════════════════════════════════════════════ */
+
+/* Overlay de fondo: cubre toda la pantalla */
+.disclaimer-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  /* Animación suave de entrada */
+  animation: disclaimerFadeIn 0.3s ease forwards;
+}
+
+/* Estado oculto: oculta sin quitar del DOM (accesibilidad) */
+.disclaimer-overlay.disclaimer-hidden {
+  display: none;
+}
+
+@keyframes disclaimerFadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* Respetar preferencia de movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+  .disclaimer-overlay { animation: none; }
+}
+
+/* Caja del modal */
+.disclaimer-box {
+  background: var(--bg-card);
+  color: var(--text-primary);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+  padding: 32px 28px;
+  max-width: 520px;
+  width: 100%;
+  text-align: center;
+  border: 2px solid var(--accent);
+}
+
+/* Icono decorativo */
+.disclaimer-icon {
+  font-size: 3rem;
+  margin-bottom: 12px;
+  line-height: 1;
+}
+
+/* Título del modal — contraste AAA */
+.disclaimer-title {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--accent);
+  margin-bottom: 20px;
+}
+
+/* Cuerpo del texto */
+.disclaimer-body {
+  text-align: left;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--text-primary);
+}
+
+.disclaimer-body p {
+  margin-bottom: 12px;
+}
+
+.disclaimer-body p:last-child {
+  margin-bottom: 0;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+/* Botón de aceptación */
+.disclaimer-btn {
+  margin-top: 24px;
+  min-width: 160px;
+  min-height: 48px;
+  font-size: 1.05rem;
+}
+
+/* ── Enlace "Info legal" en el footer ── */
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.footer-legal-link {
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.8rem;
+  cursor: pointer;
+  padding: 4px 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-align: left;
+  min-height: 44px;       /* área táctil mínima */
+  display: inline-flex;
+  align-items: center;
+}
+
+.footer-legal-link:hover {
+  color: #ffffff;
+}
+
+.footer-legal-link:focus-visible {
+  outline: 3px solid var(--warning-focus);
+  outline-offset: 2px;
+  color: #ffffff;
+}
+
+.footer-legal-link:focus:not(:focus-visible) { outline: none; }
+
+/* Responsive: ajuste del footer en móvil */
+@media (max-width: 600px) {
+  .disclaimer-box {
+    padding: 24px 16px;
+  }
+  .disclaimer-title {
+    font-size: 1.2rem;
+  }
+  .footer-legal-link {
+    text-align: center;
+  }
+}
