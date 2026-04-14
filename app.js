@@ -463,6 +463,13 @@ function toggleTheme() {
 function updateThemeIcon(theme) {
   const icon = document.getElementById('theme-icon');
   if (icon) icon.textContent = theme === 'dark' ? '☀️' : '🌙';
+  // Actualizar aria-pressed para accesibilidad y el indicador visual CSS
+  const btn = document.getElementById('btn-theme');
+  if (btn) {
+    btn.setAttribute('aria-pressed', theme === 'dark' ? 'true' : 'false');
+    btn.setAttribute('aria-label',
+      theme === 'dark' ? 'Cambiar a tema claro' : 'Cambiar a tema oscuro');
+  }
 }
 
 document.getElementById('btn-theme')?.addEventListener('click', toggleTheme);

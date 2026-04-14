@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tests Unitarios — NeuroBalance Learning</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #f0f4f8; color: #1a1a2e; margin: 0; padding: 20px; }
+    h1 { font-size: 1.5rem; color: #1F4E79; margin-bottom: 4px; }
+    .subtitle { color: #6c757d; margin-bottom: 24px; }
+    .suite { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,.08); padding: 20px; margin-bottom: 16px; border: 1px solid #dee2e6; }
+    .suite h2 { font-size: 1.1rem; color: #1F4E79; margin: 0 0 12px; }
+    .test { display: flex; align-items: flex-start; gap: 10px; padding: 8px 0; border-bottom: 1px solid #f0f0f0; font-size: 0.95rem; }
+    .test:last-child { border-bottom: none; }
+    .badge { display: inline-block; width: 72px; text-align: center; padding: 3px 8px; border-radius: 20px; font-size: 0.75rem; font-weight: 700; flex-shrink: 0; }
+    .pass { background: #d4edda; color: #155724; }
+    .fail { background: #f8d7da; color: #721c24; }
+    .skip { background: #e2e3e5; color: #383d41; }
+    .msg { color: #6c757d; font-size: 0.85rem; margin-top: 2px; }
+    .err-detail { color: #dc3545; font-size: 0.8rem; margin-top: 4px; font-family: monospace; white-space: pre-wrap; }
+    #resumen { background: #1F4E79; color: #fff; border-radius: 10px; padding: 20px; margin-top: 24px; display: flex; gap: 32px; align-items: center; }
+    #resumen .num { font-size: 2.5rem; font-weight: 800; }
+    #resumen .lbl { font-size: 0.8rem; opacity: 0.8; text-transform: uppercase; }
+    #resumen .num-fail { color: #ff6b6b; }
+    #resumen .num-pass { color: #51cf66; }
+    .loading { color: #1F4E79; font-style: italic; }
+  </style>
+</head>
+<body>
+  <h1>🧪 Tests Unitarios — NeuroBalance Learning</h1>
+  <p class="subtitle">Valida estructura de datos, scoring y algoritmo SRS</p>
+  <p class="loading" id="loading-msg">Cargando datos y ejecutando tests...</p>
+
+  <div id="suite-curso" class="suite hidden">
+    <h2>B1.1 — Estructura curso.json</h2>
+    <div id="tests-curso"></div>
+  </div>
+  <div id="suite-casos" class="suite hidden">
+    <h2>B1.2 — Estructura casos_generados.json</h2>
+    <div id="tests-casos"></div>
+  </div>
+  <div id="suite-scoring" class="suite hidden">
+    <h2>B1.3 — Sistema de scoring</h2>
+    <div id="tests-scoring"></div>
+  </div>
+  <div id="suite-srs" class="suite hidden">
+    <h2>B1.4 — Algoritmo SRS (SM-2)</h2>
+    <div id="tests-srs"></div>
+  </div>
+
+  <div id="resumen" style="display:none">
+    <div>
+      <div class="num num-pass" id="total-pass">0</div>
+      <div class="lbl">Pasados</div>
+    </div>
+    <div>
+      <div class="num num-fail" id="total-fail">0</div>
+      <div class="lbl">Fallados</div>
+    </div>
+    <div>
+      <div class="num" id="total-skip" style="color:#ffd43b">0</div>
+      <div class="lbl">Omitidos</div>
+    </div>
+    <div style="margin-left:auto">
+      <div id="veredicto" style="font-size:1.2rem;font-weight:700"></div>
+    </div>
+  </div>
+
+<script>
+/* ====================================================
+   Framework de testing mínimo en memoria
+   ==================================================== */
+const resultados = { pass: 0, fail: 0, skip: 0 };
+
+/**
+ * Renderiza un resultado de test en un contenedor HTML.
+ * @param {string} containerId - ID del div contenedor
+ * @param {string} nombre - Nombre del test
+ * @param {boolean|null} ok - true=pass, false=fail, null=skip
+ * @param {string} [msg] - Mensaje descriptivo
+ * @param {string} [err] - Detalle del error (si aplica)
+ */
+function renderTest(containerId, nombre, ok, msg = '', err = '') {
+  const container = document.getElementById(containerId);
+  const badgeClass = ok === true ? 'pass' : ok === false ? 'fail' : 'skip';
+  const badgeText = ok === true ? 'PASS' : ok === false ? 'FAIL' : 'SKIP';
+  if (ok === true) resultados.pass++;
+  else if (ok === false) resultados.fail++;
+  else resultados.skip++;
+
+  const div = document.createElement('div');
+  div.className = 'test';
+  div.innerHTML = `
+    <span class="badge ${badgeClass}">${badgeText}</span>
+    <div>
+      <div>${nombre}</div>
+      ${msg ? `<div class="msg">${msg}</div>` : ''}
+      ${err ? `<div class="err-detail">${err}</div>` : ''}
+    </div>
+  `;
+  container.appendChild(div);
+}
+
+/** Hace visible un suite */
+function showSuite(id) {
+  document.getElementById(id).classList.remove('hidden');
+}
+
+/* ====================================================
+   Carga de JSON — ruta relativa desde /tests/
+   ==================================================== */
+async function cargarJSON(ruta) {
+  const resp = await fetch(ruta);
+  if (!resp.ok) throw new Error(`HTTP ${resp.status} al cargar ${ruta}`);
+  return resp.json();
+}
+
+/* ====================================================
+   SUITE B1.1 — curso.json
+   ==================================================== */
+async function testsCurso(curso) {
+  const cid = 'tests-curso';
+  showSuite('suite-curso');
+
+  // Test 1: Existe y tiene campo modulos
+  renderTest(cid, 'curso.json tiene campo "modulos"',
+    Array.isArray(curso.modulos),
+    `Tipo encontrado: ${typeof curso.modulos}`);
+
+  // Test 2: Exactamente 4 módulos
+  renderTest(cid, 'Exactamente 4 módulos',
+    curso.modulos.length === 4,
+    `Módulos encontrados: ${curso.modulos.length}`);
+
+  // Test 3: Cada módulo tiene id, titulo, lecciones
+  let camposOk = true, camposErr = '';
+  for (const m of curso.modulos) {
+    if (!m.id || !m.titulo || !Array.isArray(m.lecciones)) {
+      camposOk = false;
+      camposErr = `Módulo con datos incompletos: id=${m.id}, titulo=${m.titulo}, lecciones=${Array.isArray(m.lecciones)}`;
+      break;
+    }
+  }
+  renderTest(cid, 'Cada módulo tiene id, titulo y lecciones', camposOk, '', camposErr);
+
+  // Test 4: Mínimo 3 lecciones por módulo
+  let minOk = true, minErr = '';
+  for (const m of curso.modulos) {
+    if (m.lecciones.length < 3) {
+      minOk = false;
+      minErr = `Módulo ${m.id} tiene solo ${m.lecciones.length} lecciones`;
+      break;
+    }
+  }
+  renderTest(cid, 'Todos los módulos tienen ≥ 3 lecciones', minOk, '', minErr);
+
+  // Test 5: Todas las lecciones tienen fuente_uuid o fuente_nombre
+  let fuenteOk = true, fuenteErr = '';
+  for (const m of curso.modulos) {
+    for (const lec of m.lecciones) {
+      if (!lec.fuente_uuid && !lec.fuente_nombre) {
+        fuenteOk = false;
+        fuenteErr = `Lección sin fuente: id=${lec.id} en módulo ${m.id}`;
+        break;
+      }
+    }
+    if (!fuenteOk) break;
+  }
+  renderTest(cid, 'Todas las lecciones tienen fuente (fuente_uuid o fuente_nombre)', fuenteOk, '', fuenteErr);
+
+  // Test 6: Lecciones con contenido sustancial (>100 caracteres)
+  let contenidoOk = true, contenidoErr = '';
+  let lecCortas = 0;
+  for (const m of curso.modulos) {
+    for (const lec of m.lecciones) {
+      if ((lec.contenido || '').length <= 100) {
+        lecCortas++;
+        if (!contenidoErr) contenidoErr = `Primera lección corta: ${lec.id} (${(lec.contenido||'').length} chars)`;
+      }
+    }
+  }
+  if (lecCortas > 0) contenidoOk = false;
+  renderTest(cid, 'Todas las lecciones tienen contenido sustancial (>100 chars)',
+    contenidoOk,
+    lecCortas > 0 ? `${lecCortas} lecciones con contenido insuficiente` : 'Todas OK',
+    contenidoErr);
+
+  // Test 7: IDs de módulos son M1-M4
+  const idsEsperados = ['M1', 'M2', 'M3', 'M4'];
+  const idsEncontrados = curso.modulos.map(m => m.id).sort();
+  const idsOk = JSON.stringify(idsEncontrados) === JSON.stringify(idsEsperados);
+  renderTest(cid, 'IDs de módulos son exactamente M1, M2, M3, M4',
+    idsOk,
+    `Encontrados: ${idsEncontrados.join(', ')}`);
+
+  // Test 8: IDs de lecciones son únicos globalmente
+  const todosIds = [];
+  curso.modulos.forEach(m => m.lecciones.forEach(l => todosIds.push(l.id)));
+  const idsUnicos = new Set(todosIds).size === todosIds.length;
+  renderTest(cid, 'IDs de lecciones son únicos en todo el curso',
+    idsUnicos,
+    `Total lecciones: ${todosIds.length}, únicos: ${new Set(todosIds).size}`);
+}
+
+/* ====================================================
+   SUITE B1.2 — casos_generados.json
+   ==================================================== */
+async function testsCasos(casos) {
+  const cid = 'tests-casos';
+  showSuite('suite-casos');
+
+  const PATRONES_VALIDOS = new Set(['P1', 'P4', 'P5', 'P9', 'P10', 'P14', 'P-CRONO', 'P-GAIN', 'P-MIX']);
+  const DIFICULTADES_VALIDAS = new Set(['facil', 'medio', 'dificil']);
+
+  // Test 1: Estructura raíz
+  renderTest(cid, 'casos_generados.json tiene campo "casos" array',
+    Array.isArray(casos.casos),
+    `Tipo: ${typeof casos.casos}`);
+
+  if (!Array.isArray(casos.casos)) return;
+
+  // Test 2: Cantidad mínima
+  renderTest(cid, 'Al menos 40 casos generados',
+    casos.casos.length >= 40,
+    `Casos encontrados: ${casos.casos.length}`);
+
+  // Test 3: patron_correcto válido en todos los casos
+  let patronOk = true, patronErr = '';
+  const patronesUsados = {};
+  for (const c of casos.casos) {
+    const p = c.patron_correcto;
+    if (!PATRONES_VALIDOS.has(p)) {
+      patronOk = false;
+      patronErr = `Patrón inválido "${p}" en ${c.caso_id} — válidos: P1,P4,P5,P9,P10,P14,P-CRONO,P-GAIN,P-MIX`;
+      break;
+    }
+    patronesUsados[p] = (patronesUsados[p] || 0) + 1;
+  }
+  renderTest(cid, 'Todos los casos tienen patron_correcto válido (P1-P9)',
+    patronOk,
+    patronOk ? `Distribución: ${Object.entries(patronesUsados).map(([k,v]) => `${k}:${v}`).join(', ')}` : '',
+    patronErr);
+
+  // Test 4: Todos los 9 patrones están representados
+  const patronesCubiertos = Object.keys(patronesUsados).length;
+  renderTest(cid, 'Los 9 patrones SNA están representados en los casos',
+    patronesCubiertos >= 9,
+    `Patrones con casos: ${patronesCubiertos}/9 — ${Object.keys(patronesUsados).join(', ')}`);
+
+  // Test 5: Métricas HRV presentes y válidas
+  let hrvOk = true, hrvErr = '';
+  for (const c of casos.casos) {
+    const hrv = c.hrv_metricas;
+    if (!hrv) { hrvOk = false; hrvErr = `${c.caso_id}: sin hrv_metricas`; break; }
+    if (!hrv.RMSSD_ms || hrv.RMSSD_ms <= 0) { hrvOk = false; hrvErr = `${c.caso_id}: RMSSD_ms inválido (${hrv.RMSSD_ms})`; break; }
+    if (!hrv.FC_media_lpm || hrv.FC_media_lpm <= 30) { hrvOk = false; hrvErr = `${c.caso_id}: FC_media_lpm inválida (${hrv.FC_media_lpm})`; break; }
+    if (hrv.LF_HF === undefined || hrv.LF_HF < 0) { hrvOk = false; hrvErr = `${c.caso_id}: LF_HF inválido`; break; }
+  }
+  renderTest(cid, 'Todos los casos tienen métricas HRV válidas (RMSSD, FC, LF/HF)', hrvOk, '', hrvErr);
+
+  // Test 6: caso_id único en todos
+  const casosIds = casos.casos.map(c => c.caso_id);
+  const idsUnicosCasos = new Set(casosIds).size === casosIds.length;
+  renderTest(cid, 'caso_id es único en todos los casos',
+    idsUnicosCasos,
+    `Total: ${casosIds.length}, únicos: ${new Set(casosIds).size}`);
+
+  // Test 7: Dificultad válida
+  let difOk = true, difErr = '';
+  for (const c of casos.casos) {
+    if (!DIFICULTADES_VALIDAS.has(c.dificultad)) {
+      difOk = false;
+      difErr = `${c.caso_id}: dificultad inválida "${c.dificultad}"`;
+      break;
+    }
+  }
+  renderTest(cid, 'Todos los casos tienen dificultad válida (facil/medio/dificil)', difOk, '', difErr);
+
+  // Test 8: razonamiento_clinico presente
+  let razonOk = true, razonErr = '';
+  for (const c of casos.casos) {
+    if (!c.razonamiento_clinico || c.razonamiento_clinico.length < 20) {
+      razonOk = false;
+      razonErr = `${c.caso_id}: razonamiento_clinico ausente o muy corto`;
+      break;
+    }
+  }
+  renderTest(cid, 'Todos los casos tienen razonamiento_clinico sustancial', razonOk, '', razonErr);
+
+  // Test 9: Campo paciente con campos obligatorios
+  let pacOk = true, pacErr = '';
+  for (const c of casos.casos) {
+    const p = c.paciente;
+    if (!p || !p.edad || !p.sexo || !p.motivo_consulta) {
+      pacOk = false;
+      pacErr = `${c.caso_id}: paciente incompleto`;
+      break;
+    }
+    if (!Array.isArray(p.antecedentes) || p.antecedentes.length === 0) {
+      pacOk = false;
+      pacErr = `${c.caso_id}: antecedentes del paciente vacíos`;
+      break;
+    }
+  }
+  renderTest(cid, 'Todos los casos tienen datos del paciente completos', pacOk, '', pacErr);
+}
+
+/* ====================================================
+   SUITE B1.3 — Sistema de scoring (funciones puras)
+   ==================================================== */
+function testsScoring() {
+  const cid = 'tests-scoring';
+  showSuite('suite-scoring');
+
+  // --- Función de puntuación de test (lógica extraída del código de la app) ---
+  /**
+   * Calcula puntuación de un test de módulo.
+   * Replica la lógica en app.js: nCorrectas / nTotal * 100
+   * @param {Array} respuestas - [{respuesta, correcta: bool}]
+   * @returns {number} porcentaje 0-100
+   */
+  function calcularPuntuacion(respuestas) {
+    if (!respuestas || respuestas.length === 0) return 0;
+    const correctas = respuestas.filter(r => r.correcta).length;
+    return Math.round((correctas / respuestas.length) * 100);
+  }
+
+  /**
+   * Determina si aprueba el test (umbral ≥70%).
+   */
+  function aprueba(score) { return score >= 70; }
+
+  /**
+   * Scoring de nivel de dificultad adaptativo.
+   * Fácil = 1pt, Medio = 2pt, Difícil = 3pt
+   */
+  function calcularPuntuacionPonderada(respuestas) {
+    const pesos = { facil: 1, medio: 2, dificil: 3 };
+    let maxPts = 0, obtenidos = 0;
+    for (const r of respuestas) {
+      const peso = pesos[r.nivel] || 1;
+      maxPts += peso;
+      if (r.correcta) obtenidos += peso;
+    }
+    return maxPts === 0 ? 0 : Math.round((obtenidos / maxPts) * 100);
+  }
+
+  // Test 1: 0 correctas → 0%
+  renderTest(cid, 'Score con 0 correctas = 0%',
+    calcularPuntuacion([{correcta:false},{correcta:false},{correcta:false}]) === 0,
+    'calcularPuntuacion([false,false,false]) debe retornar 0');
+
+  // Test 2: Todas correctas → 100%
+  renderTest(cid, 'Score con todas correctas = 100%',
+    calcularPuntuacion([{correcta:true},{correcta:true},{correcta:true}]) === 100,
+    'calcularPuntuacion([true,true,true]) debe retornar 100');
+
+  // Test 3: 50% correctas → 50%
+  renderTest(cid, 'Score con 50% correctas = 50%',
+    calcularPuntuacion([{correcta:true},{correcta:false}]) === 50,
+    'calcularPuntuacion([true,false]) debe retornar 50');
+
+  // Test 4: 3 de 4 → 75%
+  renderTest(cid, 'Score con 3/4 correctas = 75%',
+    calcularPuntuacion([{correcta:true},{correcta:true},{correcta:true},{correcta:false}]) === 75,
+    'calcularPuntuacion(3/4 correctas) debe retornar 75');
+
+  // Test 5: Respuestas vacías → 0%
+  renderTest(cid, 'Score con lista vacía = 0%',
+    calcularPuntuacion([]) === 0,
+    'calcularPuntuacion([]) debe retornar 0');
+
+  // Test 6: Umbral de aprobado (≥70%)
+  renderTest(cid, 'Umbral de aprobado: 70% aprueba',
+    aprueba(70) === true,
+    '70% debe aprobar');
+
+  renderTest(cid, 'Umbral de aprobado: 69% no aprueba',
+    aprueba(69) === false,
+    '69% no debe aprobar');
+
+  // Test 7: Scoring ponderado por dificultad
+  const resp_ponder = [
+    {correcta:true,  nivel:'dificil'}, // 3pt obtenidos / 3pt max
+    {correcta:false, nivel:'facil'},   // 0pt obtenidos / 1pt max
+    {correcta:true,  nivel:'medio'},   // 2pt obtenidos / 2pt max
+  ]; // 5/6 = 83%
+  const ponderado = calcularPuntuacionPonderada(resp_ponder);
+  renderTest(cid, 'Scoring ponderado: dificil(ok)+facil(mal)+medio(ok) = 83%',
+    ponderado === 83,
+    `Obtenido: ${ponderado}% (esperado: 83%)`);
+
+  // Test 8: Scoring ponderado todo correcto
+  const resp_todo = [
+    {correcta:true, nivel:'facil'},
+    {correcta:true, nivel:'medio'},
+    {correcta:true, nivel:'dificil'},
+  ]; // 1+2+3=6/6 = 100%
+  renderTest(cid, 'Scoring ponderado todo correcto = 100%',
+    calcularPuntuacionPonderada(resp_todo) === 100,
+    `Obtenido: ${calcularPuntuacionPonderada(resp_todo)}%`);
+
+  // Test 9: Score redondeado (no decimales extraños)
+  const score_raro = calcularPuntuacion(
+    Array.from({length:3}, (_,i) => ({correcta: i < 2})) // 2/3 = 66.66 → 67
+  );
+  renderTest(cid, 'Score 2/3 se redondea correctamente a 67%',
+    score_raro === 67,
+    `Obtenido: ${score_raro}% (esperado: 67%)`);
+}
+
+/* ====================================================
+   SUITE B1.4 — Algoritmo SRS (SM-2 simulado en memoria)
+   ==================================================== */
+function testsSRS() {
+  const cid = 'tests-srs';
+  showSuite('suite-srs');
+
+  // Simulación del algoritmo SRS de srs.js sin localStorage
+  function crearEstado() {
+    return {
+      intervalo: 1,
+      facilidad: 2.5,
+      repeticiones: 0,
+      aciertos_consecutivos: 0,
+      ultimo_intento: null,
+      proxima_revision: null,
+      total_intentos: 0,
+      total_aciertos: 0
+    };
+  }
+
+  function actualizarEstado(state, correcto) {
+    const s = JSON.parse(JSON.stringify(state)); // clon
+    s.total_intentos++;
+    if (correcto) {
+      s.total_aciertos++;
+      s.aciertos_consecutivos++;
+      s.repeticiones++;
+      if (s.repeticiones === 1) s.intervalo = 1;
+      else if (s.repeticiones === 2) s.intervalo = 3;
+      else s.intervalo = Math.round(s.intervalo * s.facilidad);
+      s.facilidad = Math.max(1.3, s.facilidad + 0.1);
+    } else {
+      s.aciertos_consecutivos = 0;
+      s.repeticiones = 0;
+      s.intervalo = 1;
+      s.facilidad = Math.max(1.3, s.facilidad - 0.2);
+    }
+    return s;
+  }
+
+  // Test 1: Estado inicial tiene valores correctos
+  const init = crearEstado();
+  renderTest(cid, 'Estado inicial: intervalo=1, facilidad=2.5, repeticiones=0',
+    init.intervalo === 1 && init.facilidad === 2.5 && init.repeticiones === 0,
+    `intervalo=${init.intervalo}, facilidad=${init.facilidad}, repeticiones=${init.repeticiones}`);
+
+  // Test 2: Primer acierto → repeticiones=1, intervalo=1
+  const tras_1 = actualizarEstado(init, true);
+  renderTest(cid, 'Primer acierto: repeticiones=1, intervalo permanece 1',
+    tras_1.repeticiones === 1 && tras_1.intervalo === 1,
+    `repeticiones=${tras_1.repeticiones}, intervalo=${tras_1.intervalo}`);
+
+  // Test 3: Segundo acierto consecutivo → intervalo=3
+  const tras_2 = actualizarEstado(tras_1, true);
+  renderTest(cid, 'Segundo acierto: intervalo salta a 3 días',
+    tras_2.repeticiones === 2 && tras_2.intervalo === 3,
+    `repeticiones=${tras_2.repeticiones}, intervalo=${tras_2.intervalo}`);
+
+  // Test 4: Tercer acierto → intervalo = round(3 * 2.7) = round(8.1) = 8
+  const tras_3 = actualizarEstado(tras_2, true);
+  const esperado_3 = Math.round(3 * tras_2.facilidad);
+  renderTest(cid, `Tercer acierto: intervalo = round(3 × ${tras_2.facilidad}) = ${esperado_3} días`,
+    tras_3.intervalo === esperado_3,
+    `intervalo obtenido=${tras_3.intervalo}, esperado=${esperado_3}`);
+
+  // Test 5: Facilidad aumenta con aciertos (≥ inicial + 0.1)
+  renderTest(cid, 'Facilidad aumenta 0.1 por cada acierto',
+    Math.abs((tras_1.facilidad - init.facilidad) - 0.1) < 0.001,
+    `facilidad inicial=${init.facilidad}, tras 1 acierto=${tras_1.facilidad}`);
+
+  // Test 6: Fallo resetea repeticiones e intervalo a 1
+  const tras_fallo = actualizarEstado(tras_3, false);
+  renderTest(cid, 'Fallo: repeticiones y aciertos_consecutivos se resetean a 0',
+    tras_fallo.repeticiones === 0 && tras_fallo.aciertos_consecutivos === 0 && tras_fallo.intervalo === 1,
+    `repeticiones=${tras_fallo.repeticiones}, aciertos_consec=${tras_fallo.aciertos_consecutivos}, intervalo=${tras_fallo.intervalo}`);
+
+  // Test 7: Facilidad no baja de 1.3 (mínimo)
+  let s = crearEstado();
+  // Aplicar muchos fallos para forzar mínimo
+  for (let i = 0; i < 20; i++) { s = actualizarEstado(s, false); }
+  renderTest(cid, 'Facilidad nunca baja de 1.3 (mínimo SM-2) tras muchos fallos',
+    s.facilidad >= 1.3,
+    `facilidad tras 20 fallos: ${s.facilidad}`);
+
+  // Test 8: total_intentos y total_aciertos se acumulan correctamente
+  let s2 = crearEstado();
+  s2 = actualizarEstado(s2, true);
+  s2 = actualizarEstado(s2, false);
+  s2 = actualizarEstado(s2, true);
+  renderTest(cid, 'total_intentos=3, total_aciertos=2 tras acierto+fallo+acierto',
+    s2.total_intentos === 3 && s2.total_aciertos === 2,
+    `intentos=${s2.total_intentos}, aciertos=${s2.total_aciertos}`);
+
+  // Test 9: Después de 3 aciertos consecutivos, aciertos_consecutivos=3 (dominado)
+  let s3 = crearEstado();
+  s3 = actualizarEstado(s3, true);
+  s3 = actualizarEstado(s3, true);
+  s3 = actualizarEstado(s3, true);
+  renderTest(cid, 'Tras 3 aciertos consecutivos, aciertos_consecutivos=3 (caso "dominado")',
+    s3.aciertos_consecutivos === 3,
+    `aciertos_consecutivos=${s3.aciertos_consecutivos}`);
+
+  // Test 10: Fallo tras dominado resetea aciertos_consecutivos
+  const s3_fallo = actualizarEstado(s3, false);
+  renderTest(cid, 'Fallo tras caso dominado resetea aciertos_consecutivos a 0',
+    s3_fallo.aciertos_consecutivos === 0,
+    `aciertos_consecutivos=${s3_fallo.aciertos_consecutivos}`);
+}
+
+/* ====================================================
+   Orquestador principal
+   ==================================================== */
+async function ejecutarTodos() {
+  // Rutas relativas desde /tests/
+  const BASE = '../data/';
+
+  try {
+    const [curso, casos] = await Promise.all([
+      cargarJSON(BASE + 'curso.json'),
+      cargarJSON(BASE + 'casos_generados.json')
+    ]);
+
+    await testsCurso(curso);
+    await testsCasos(casos);
+    testsScoring();
+    testsSRS();
+
+  } catch (err) {
+    // Si falla la carga de archivos, muestra lo que pueda y reporta error
+    console.error('Error cargando datos:', err);
+
+    // Igual ejecutamos los tests que no necesitan datos externos
+    testsScoring();
+    testsSRS();
+
+    // Añadir un error visible por la carga fallida
+    document.getElementById('loading-msg').innerHTML =
+      `<span style="color:#dc3545">⚠️ No se pudieron cargar los JSON de datos (${err.message}). ` +
+      `Los tests de estructura de datos se omitieron. ` +
+      `Ejecuta desde un servidor HTTP local (Live Server, python -m http.server, etc.)</span>`;
+  }
+
+  // Resumen final
+  document.getElementById('loading-msg').style.display = 'none';
+  const resDiv = document.getElementById('resumen');
+  resDiv.style.display = 'flex';
+  document.getElementById('total-pass').textContent = resultados.pass;
+  document.getElementById('total-fail').textContent = resultados.fail;
+  document.getElementById('total-skip').textContent = resultados.skip;
+
+  const total = resultados.pass + resultados.fail;
+  const veredicto = document.getElementById('veredicto');
+  if (resultados.fail === 0) {
+    veredicto.textContent = `✅ Todos los tests pasan (${resultados.pass}/${total})`;
+    veredicto.style.color = '#51cf66';
+  } else {
+    veredicto.textContent = `❌ ${resultados.fail} test(s) fallaron`;
+    veredicto.style.color = '#ff6b6b';
+  }
+}
+
+// Arrancar al cargar la página
+window.addEventListener('DOMContentLoaded', ejecutarTodos);
+</script>
+</body>
+</html>
